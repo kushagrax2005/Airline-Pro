@@ -1,0 +1,13 @@
+====== AIRLINE TICKET ======
+Reservation ID: RES105
+Name: kushagra
+Email: kush@gmail.com
+Passport: 1234
+
+Flight No: SG1002
+From: Mumbai    To: Bangalore
+Date: 10-06-2025
+Price: ₹3784.00
+
+Issued: Wed Nov 12 11:19:21 IST 2025
+============================

@@ -1,0 +1,13 @@
+====== AIRLINE TICKET ======
+Reservation ID: RES106
+Name: kushagra
+Email: kush@gmail.com
+Passport: 1234
+
+Flight No: AI1004
+From: Jaipur    To: Hyderabad
+Date: 20-07-2025
+Price: ₹4351.00
+
+Issued: Wed Nov 12 11:22:55 IST 2025
+============================

@@ -1,0 +1,13 @@
+====== AIRLINE TICKET ======
+Reservation ID: RES104
+Name: kushagra
+Email: kush@gmail.com
+Passport: 1234
+
+Flight No: UK1009
+From: Chennai    To: Bangalore
+Date: 15-01-2025
+Price: ₹7892.00
+
+Issued: Wed Nov 12 11:10:02 IST 2025
+============================

@@ -1,0 +1,13 @@
+====== AIRLINE TICKET ======
+Reservation ID: RES108
+Name: kushagra
+Email: kush@gmail.com
+Passport: 1234
+
+Flight No: UK1003
+From: Mumbai    To: Goa
+Date: 15-06-2025
+Price: ₹6682.00
+
+Issued: Wed Nov 12 11:39:35 IST 2025
+============================

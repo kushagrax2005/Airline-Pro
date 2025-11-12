@@ -1,0 +1,1127 @@
+=== Flights ===
+UK1001   Goa        → Kolkata    17-03-2025   Seats: 57 ₹3276.00  GoFirst    06:32-18:04
+SG1002   Mumbai     → Bangalore  10-06-2025   Seats: 78 ₹3784.00  SpiceJet   02:35-07:06
+UK1003   Mumbai     → Goa        15-06-2025   Seats: 63 ₹6682.00  IndiGo     21:01-02:39
+AI1004   Jaipur     → Hyderabad  20-07-2025   Seats: 55 ₹4351.00  IndiGo     21:32-23:30
+SG1005   Goa        → Bangalore  15-05-2025   Seats: 38 ₹3254.00  Akasa Air  18:53-11:37
+UK1006   Jaipur     → Bangalore  16-10-2025   Seats: 36 ₹4416.00  IndiGo     01:21-15:50
+QP1007   Bangalore  → Pune       25-03-2025   Seats: 43 ₹5112.00  Akasa Air  10:22-17:50
+UK1008   Delhi      → Jaipur     01-12-2025   Seats: 55 ₹7872.00  Air India  11:26-23:23
+UK1009   Chennai    → Bangalore  15-01-2025   Seats: 50 ₹7892.00  SpiceJet   10:50-18:50
+SG1010   Kolkata    → Bangalore  13-12-2025   Seats: 44 ₹4492.00  Akasa Air  13:01-16:50
+SG1011   Jaipur     → Ahmedabad  26-02-2025   Seats: 55 ₹6020.00  Air India  20:19-03:40
+AI1012   Delhi      → Goa        19-08-2025   Seats: 71 ₹7860.00  IndiGo     17:34-19:05
+QP1013   Jaipur     → Hyderabad  23-05-2025   Seats: 67 ₹3377.00  Akasa Air  06:52-10:31
+G81014   Pune       → Hyderabad  28-02-2025   Seats: 60 ₹3042.00  Akasa Air  09:19-04:23
+AI1015   Hyderabad  → Ahmedabad  17-07-2025   Seats: 55 ₹4563.00  IndiGo     09:03-14:22
+G81016   Mumbai     → Hyderabad  03-03-2025   Seats: 58 ₹3375.00  GoFirst    18:46-12:19
+UK1017   Kolkata    → Ahmedabad  09-02-2025   Seats: 66 ₹7249.00  SpiceJet   16:51-09:30
+G81018   Chennai    → Kolkata    16-02-2025   Seats: 37 ₹3873.00  Vistara    20:34-01:15
+UK1019   Bangalore  → Ahmedabad  02-10-2025   Seats: 30 ₹3243.00  Air India  07:46-21:15
+QP1020   Hyderabad  → Jaipur     16-02-2025   Seats: 20 ₹6286.00  SpiceJet   19:12-17:22
+SG1021   Mumbai     → Goa        06-03-2025   Seats: 54 ₹4042.00  Air India  06:11-05:33
+UK1022   Kolkata    → Delhi      12-03-2025   Seats: 66 ₹7221.00  GoFirst    15:59-01:16
+SG1023   Mumbai     → Jaipur     22-01-2025   Seats: 39 ₹6628.00  Vistara    10:29-02:00
+AI1024   Pune       → Jaipur     16-03-2025   Seats: 56 ₹5178.00  SpiceJet   00:17-11:24
+AI1025   Chennai    → Mumbai     24-12-2025   Seats: 54 ₹5111.00  Vistara    07:59-13:22
+6E1026   Jaipur     → Bangalore  25-06-2025   Seats: 28 ₹4673.00  Vistara    02:02-16:52
+SG1027   Bangalore  → Delhi      28-05-2025   Seats: 71 ₹7113.00  IndiGo     18:14-05:43
+SG1028   Delhi      → Jaipur     03-04-2025   Seats: 61 ₹3862.00  Vistara    03:20-19:15
+AI1029   Chennai    → Hyderabad  08-10-2025   Seats: 26 ₹3593.00  Air India  11:05-01:24
+UK1030   Pune       → Kolkata    08-08-2025   Seats: 43 ₹7139.00  SpiceJet   01:23-04:22
+QP1031   Hyderabad  → Delhi      15-09-2025   Seats: 36 ₹5455.00  SpiceJet   21:47-14:00
+SG1032   Delhi      → Mumbai     20-08-2025   Seats: 39 ₹5916.00  GoFirst    07:15-15:54
+G81033   Kolkata    → Delhi      06-11-2025   Seats: 61 ₹7526.00  Vistara    23:11-03:40
+6E1034   Chennai    → Jaipur     07-06-2025   Seats: 33 ₹7102.00  IndiGo     19:08-00:20
+QP1035   Pune       → Jaipur     15-07-2025   Seats: 64 ₹5254.00  IndiGo     10:57-21:43
+G81036   Ahmedabad  → Hyderabad  12-12-2025   Seats: 79 ₹3781.00  Vistara    13:27-07:04
+AI1037   Jaipur     → Kolkata    24-01-2025   Seats: 71 ₹4578.00  Vistara    12:48-13:09
+UK1038   Ahmedabad  → Delhi      24-05-2025   Seats: 39 ₹7407.00  Air India  22:48-20:31
+AI1039   Ahmedabad  → Pune       17-11-2025   Seats: 72 ₹3981.00  Vistara    18:13-14:20
+6E1040   Goa        → Chennai    19-01-2025   Seats: 68 ₹6543.00  Air India  10:38-20:31
+6E1041   Mumbai     → Delhi      24-09-2025   Seats: 56 ₹7420.00  Air India  15:56-19:13
+SG1042   Bangalore  → Pune       18-12-2025   Seats: 37 ₹5934.00  SpiceJet   07:21-11:00
+6E1043   Delhi      → Pune       28-10-2025   Seats: 49 ₹7484.00  Akasa Air  08:51-10:48
+6E1044   Hyderabad  → Jaipur     17-09-2025   Seats: 50 ₹6094.00  GoFirst    01:36-04:09
+UK1045   Bangalore  → Goa        01-02-2025   Seats: 65 ₹7057.00  GoFirst    18:53-16:40
+UK1046   Jaipur     → Chennai    27-04-2025   Seats: 78 ₹3105.00  Vistara    13:24-02:25
+AI1047   Goa        → Mumbai     05-04-2025   Seats: 22 ₹6142.00  Air India  20:21-00:35
+G81048   Kolkata    → Hyderabad  24-07-2025   Seats: 77 ₹7008.00  Air India  05:13-13:57
+AI1049   Delhi      → Chennai    16-10-2025   Seats: 29 ₹5681.00  SpiceJet   13:45-10:51
+QP1050   Pune       → Mumbai     06-11-2025   Seats: 36 ₹6014.00  GoFirst    21:55-05:53
+AI1051   Kolkata    → Bangalore  13-11-2025   Seats: 65 ₹6171.00  IndiGo     13:36-10:35
+UK1052   Pune       → Mumbai     10-11-2025   Seats: 40 ₹4034.00  IndiGo     20:18-02:01
+UK1053   Hyderabad  → Goa        03-12-2025   Seats: 35 ₹4975.00  IndiGo     12:40-05:14
+6E1054   Ahmedabad  → Jaipur     13-12-2025   Seats: 74 ₹4867.00  Akasa Air  19:27-18:32
+UK1055   Bangalore  → Mumbai     17-06-2025   Seats: 23 ₹7980.00  IndiGo     13:42-08:07
+UK1056   Ahmedabad  → Hyderabad  28-10-2025   Seats: 60 ₹5230.00  Vistara    22:22-20:28
+AI1057   Ahmedabad  → Bangalore  19-06-2025   Seats: 34 ₹6880.00  IndiGo     12:21-10:53
+6E1058   Jaipur     → Ahmedabad  25-09-2025   Seats: 65 ₹3581.00  Vistara    09:00-01:47
+6E1059   Jaipur     → Ahmedabad  25-11-2025   Seats: 21 ₹5757.00  Air India  07:04-22:36
+AI1060   Jaipur     → Mumbai     20-04-2025   Seats: 45 ₹5831.00  Vistara    05:02-02:11
+AI1061   Pune       → Hyderabad  04-06-2025   Seats: 25 ₹5494.00  Vistara    22:23-15:44
+UK1062   Chennai    → Ahmedabad  28-06-2025   Seats: 51 ₹4782.00  Air India  09:35-05:33
+UK1063   Bangalore  → Goa        23-03-2025   Seats: 78 ₹5537.00  GoFirst    20:20-02:04
+QP1064   Delhi      → Jaipur     20-04-2025   Seats: 70 ₹6721.00  IndiGo     08:48-16:06
+SG1065   Ahmedabad  → Kolkata    24-12-2025   Seats: 25 ₹3006.00  SpiceJet   05:41-07:12
+G81066   Hyderabad  → Ahmedabad  15-02-2025   Seats: 69 ₹4901.00  SpiceJet   05:49-01:50
+AI1067   Bangalore  → Chennai    11-01-2025   Seats: 36 ₹7084.00  Air India  11:03-19:07
+AI1068   Jaipur     → Ahmedabad  13-04-2025   Seats: 70 ₹3544.00  Vistara    00:53-07:16
+QP1069   Goa        → Pune       19-11-2025   Seats: 41 ₹5623.00  GoFirst    18:37-01:55
+G81070   Mumbai     → Goa        27-10-2025   Seats: 20 ₹3722.00  IndiGo     16:25-15:54
+6E1071   Goa        → Mumbai     10-02-2025   Seats: 62 ₹5672.00  GoFirst    19:05-13:01
+SG1072   Jaipur     → Bangalore  09-02-2025   Seats: 53 ₹6392.00  SpiceJet   13:59-01:37
+AI1073   Ahmedabad  → Jaipur     28-03-2025   Seats: 57 ₹7293.00  Vistara    10:53-00:17
+QP1074   Chennai    → Goa        16-06-2025   Seats: 73 ₹6754.00  SpiceJet   21:47-01:04
+AI1075   Delhi      → Bangalore  07-04-2025   Seats: 43 ₹7196.00  GoFirst    22:01-18:21
+QP1076   Hyderabad  → Pune       06-11-2025   Seats: 26 ₹7284.00  SpiceJet   15:37-22:33
+AI1077   Jaipur     → Mumbai     20-02-2025   Seats: 45 ₹6114.00  GoFirst    20:44-01:32
+QP1078   Kolkata    → Pune       02-05-2025   Seats: 37 ₹7605.00  GoFirst    00:47-10:53
+AI1079   Goa        → Pune       14-08-2025   Seats: 35 ₹5105.00  GoFirst    11:00-18:57
+SG1080   Goa        → Mumbai     15-03-2025   Seats: 36 ₹5413.00  SpiceJet   15:44-20:03
+SG1081   Ahmedabad  → Mumbai     01-07-2025   Seats: 48 ₹7262.00  GoFirst    17:59-14:47
+SG1082   Hyderabad  → Chennai    10-11-2025   Seats: 37 ₹5677.00  Akasa Air  21:23-05:56
+UK1083   Ahmedabad  → Mumbai     01-06-2025   Seats: 53 ₹5880.00  Air India  18:27-05:30
+QP1084   Hyderabad  → Kolkata    13-12-2025   Seats: 73 ₹5468.00  Air India  14:45-21:52
+UK1085   Delhi      → Kolkata    22-12-2025   Seats: 28 ₹7460.00  Akasa Air  02:04-08:17
+UK1086   Jaipur     → Ahmedabad  19-02-2025   Seats: 30 ₹6401.00  GoFirst    03:11-15:11
+G81087   Hyderabad  → Ahmedabad  04-11-2025   Seats: 36 ₹4949.00  Air India  11:04-22:50
+UK1088   Pune       → Hyderabad  20-06-2025   Seats: 39 ₹7630.00  Akasa Air  11:16-04:56
+G81089   Pune       → Ahmedabad  22-06-2025   Seats: 26 ₹6609.00  Air India  14:39-18:42
+G81090   Pune       → Goa        17-04-2025   Seats: 59 ₹6932.00  IndiGo     23:57-03:13
+G81091   Jaipur     → Goa        28-05-2025   Seats: 24 ₹4077.00  IndiGo     17:20-06:45
+G81092   Delhi      → Bangalore  04-09-2025   Seats: 79 ₹7454.00  Akasa Air  05:09-02:43
+6E1093   Pune       → Bangalore  17-08-2025   Seats: 33 ₹7123.00  Air India  03:39-17:43
+G81094   Bangalore  → Goa        27-04-2025   Seats: 34 ₹5755.00  Akasa Air  20:27-21:35
+QP1095   Delhi      → Chennai    28-06-2025   Seats: 49 ₹6623.00  SpiceJet   06:37-04:41
+SG1096   Hyderabad  → Jaipur     12-03-2025   Seats: 57 ₹6118.00  IndiGo     23:17-14:50
+6E1097   Pune       → Goa        24-05-2025   Seats: 66 ₹5143.00  SpiceJet   17:02-04:08
+UK1098   Bangalore  → Kolkata    06-10-2025   Seats: 61 ₹7240.00  SpiceJet   21:08-15:46
+SG1099   Goa        → Bangalore  16-03-2025   Seats: 35 ₹3128.00  Air India  13:34-10:08
+AI1100   Bangalore  → Kolkata    12-12-2025   Seats: 35 ₹3168.00  Vistara    22:44-22:08
+G81101   Mumbai     → Goa        01-08-2025   Seats: 72 ₹4268.00  Akasa Air  04:45-19:09
+QP1102   Delhi      → Hyderabad  25-11-2025   Seats: 60 ₹7368.00  GoFirst    05:15-01:26
+G81103   Jaipur     → Hyderabad  27-01-2025   Seats: 78 ₹6635.00  GoFirst    12:32-21:27
+AI1104   Pune       → Ahmedabad  16-04-2025   Seats: 50 ₹6734.00  GoFirst    11:50-08:02
+AI1105   Ahmedabad  → Bangalore  10-04-2025   Seats: 32 ₹4944.00  IndiGo     17:41-07:35
+AI1106   Kolkata    → Chennai    07-06-2025   Seats: 36 ₹7699.00  Akasa Air  07:40-02:33
+6E1107   Mumbai     → Kolkata    13-04-2025   Seats: 37 ₹3502.00  Akasa Air  22:35-03:31
+G81108   Jaipur     → Ahmedabad  03-01-2025   Seats: 69 ₹6923.00  Air India  10:32-01:22
+G81109   Ahmedabad  → Mumbai     02-08-2025   Seats: 49 ₹4482.00  Air India  19:31-14:39
+UK1110   Mumbai     → Jaipur     15-01-2025   Seats: 50 ₹7354.00  Vistara    06:04-17:11
+UK1111   Delhi      → Chennai    19-01-2025   Seats: 45 ₹4161.00  Air India  10:47-13:32
+G81112   Mumbai     → Kolkata    26-04-2025   Seats: 78 ₹7514.00  SpiceJet   05:47-18:03
+G81113   Kolkata    → Ahmedabad  06-09-2025   Seats: 38 ₹7308.00  IndiGo     23:45-08:10
+SG1114   Chennai    → Delhi      14-11-2025   Seats: 54 ₹3513.00  Vistara    20:12-15:59
+6E1115   Pune       → Goa        15-09-2025   Seats: 42 ₹3202.00  GoFirst    21:51-15:14
+QP1116   Jaipur     → Bangalore  19-08-2025   Seats: 71 ₹3665.00  Akasa Air  07:43-18:21
+UK1117   Goa        → Hyderabad  10-03-2025   Seats: 71 ₹4041.00  IndiGo     23:05-13:50
+6E1118   Kolkata    → Hyderabad  19-03-2025   Seats: 29 ₹4109.00  Air India  00:25-21:48
+G81119   Mumbai     → Pune       14-04-2025   Seats: 65 ₹3387.00  Vistara    22:09-12:59
+AI1120   Kolkata    → Ahmedabad  28-07-2025   Seats: 58 ₹7980.00  IndiGo     13:06-03:36
+QP1121   Mumbai     → Bangalore  16-10-2025   Seats: 70 ₹3202.00  IndiGo     03:59-11:33
+UK1122   Chennai    → Pune       17-03-2025   Seats: 54 ₹3597.00  SpiceJet   03:51-12:49
+QP1123   Ahmedabad  → Hyderabad  15-05-2025   Seats: 38 ₹4643.00  SpiceJet   03:44-23:07
+SG1124   Delhi      → Chennai    02-01-2025   Seats: 69 ₹6483.00  SpiceJet   20:59-23:44
+UK1125   Pune       → Jaipur     22-08-2025   Seats: 42 ₹7941.00  Vistara    08:10-18:28
+AI1126   Bangalore  → Kolkata    21-05-2025   Seats: 33 ₹7725.00  IndiGo     14:10-12:37
+6E1127   Jaipur     → Delhi      23-09-2025   Seats: 70 ₹5188.00  Air India  05:43-02:53
+6E1128   Goa        → Kolkata    17-04-2025   Seats: 77 ₹6667.00  IndiGo     15:30-13:45
+6E1129   Kolkata    → Pune       22-09-2025   Seats: 43 ₹4956.00  Akasa Air  02:08-23:42
+AI1130   Bangalore  → Pune       20-06-2025   Seats: 56 ₹4833.00  Vistara    23:53-01:43
+QP1131   Ahmedabad  → Goa        22-10-2025   Seats: 74 ₹5360.00  Vistara    14:56-22:29
+UK1132   Chennai    → Pune       27-07-2025   Seats: 79 ₹7626.00  GoFirst    18:03-21:35
+UK1133   Goa        → Ahmedabad  13-06-2025   Seats: 75 ₹5261.00  Vistara    10:03-18:07
+QP1134   Jaipur     → Delhi      22-07-2025   Seats: 78 ₹5970.00  GoFirst    12:38-00:07
+6E1135   Jaipur     → Ahmedabad  05-02-2025   Seats: 73 ₹4697.00  Air India  15:06-13:54
+SG1136   Mumbai     → Ahmedabad  10-07-2025   Seats: 79 ₹7858.00  IndiGo     21:58-01:58
+QP1137   Mumbai     → Jaipur     05-02-2025   Seats: 68 ₹4542.00  Air India  09:29-20:10
+SG1138   Delhi      → Ahmedabad  04-07-2025   Seats: 38 ₹5898.00  Air India  04:34-12:18
+SG1139   Pune       → Jaipur     04-05-2025   Seats: 32 ₹6531.00  SpiceJet   07:39-00:28
+SG1140   Chennai    → Bangalore  25-11-2025   Seats: 21 ₹3069.00  Akasa Air  05:02-20:55
+QP1141   Jaipur     → Mumbai     11-03-2025   Seats: 53 ₹5863.00  GoFirst    16:06-09:22
+G81142   Pune       → Mumbai     11-07-2025   Seats: 55 ₹5786.00  Akasa Air  22:47-08:37
+SG1143   Jaipur     → Kolkata    06-06-2025   Seats: 52 ₹3423.00  Vistara    06:12-04:12
+AI1144   Hyderabad  → Bangalore  07-11-2025   Seats: 54 ₹3414.00  GoFirst    15:57-10:40
+QP1145   Delhi      → Hyderabad  06-02-2025   Seats: 75 ₹3263.00  Vistara    20:57-23:23
+SG1146   Jaipur     → Ahmedabad  22-01-2025   Seats: 61 ₹7880.00  SpiceJet   09:31-02:59
+AI1147   Goa        → Pune       10-02-2025   Seats: 70 ₹7748.00  Vistara    20:09-12:33
+QP1148   Pune       → Jaipur     19-06-2025   Seats: 68 ₹4962.00  Air India  20:34-04:01
+SG1149   Goa        → Bangalore  04-04-2025   Seats: 61 ₹7229.00  Air India  02:31-01:54
+6E1150   Ahmedabad  → Jaipur     01-01-2025   Seats: 63 ₹7085.00  SpiceJet   01:39-02:20
+6E1151   Pune       → Hyderabad  09-06-2025   Seats: 28 ₹4770.00  Air India  11:19-16:32
+QP1152   Goa        → Ahmedabad  18-06-2025   Seats: 79 ₹4700.00  Akasa Air  01:37-01:00
+UK1153   Goa        → Ahmedabad  15-05-2025   Seats: 58 ₹7663.00  SpiceJet   12:03-03:11
+6E1154   Ahmedabad  → Bangalore  04-08-2025   Seats: 61 ₹7364.00  Vistara    13:49-10:42
+UK1155   Hyderabad  → Bangalore  23-02-2025   Seats: 68 ₹3665.00  SpiceJet   14:37-07:30
+AI1156   Ahmedabad  → Pune       19-12-2025   Seats: 61 ₹7106.00  Air India  18:31-06:44
+SG1157   Hyderabad  → Bangalore  10-03-2025   Seats: 35 ₹7937.00  Vistara    08:30-19:31
+G81158   Bangalore  → Chennai    04-04-2025   Seats: 64 ₹6086.00  Air India  00:45-17:54
+6E1159   Jaipur     → Ahmedabad  06-05-2025   Seats: 52 ₹5672.00  SpiceJet   08:04-10:01
+UK1160   Bangalore  → Delhi      21-04-2025   Seats: 41 ₹6613.00  IndiGo     22:10-08:35
+6E1161   Pune       → Bangalore  10-11-2025   Seats: 65 ₹5334.00  SpiceJet   16:34-07:27
+QP1162   Kolkata    → Hyderabad  13-01-2025   Seats: 21 ₹7758.00  GoFirst    08:08-01:42
+QP1163   Goa        → Bangalore  12-11-2025   Seats: 62 ₹7310.00  IndiGo     04:28-20:42
+QP1164   Chennai    → Hyderabad  18-12-2025   Seats: 31 ₹5435.00  SpiceJet   11:09-08:49
+SG1165   Hyderabad  → Pune       21-11-2025   Seats: 64 ₹7973.00  SpiceJet   11:02-21:25
+QP1166   Chennai    → Jaipur     25-09-2025   Seats: 63 ₹7166.00  Vistara    05:30-17:09
+AI1167   Chennai    → Bangalore  13-06-2025   Seats: 71 ₹3853.00  Vistara    01:41-16:00
+SG1168   Goa        → Ahmedabad  13-03-2025   Seats: 25 ₹6901.00  IndiGo     21:31-21:16
+6E1169   Mumbai     → Chennai    26-02-2025   Seats: 67 ₹7702.00  Air India  08:24-06:25
+G81170   Chennai    → Kolkata    11-03-2025   Seats: 69 ₹6374.00  GoFirst    05:13-21:17
+6E1171   Mumbai     → Chennai    24-02-2025   Seats: 28 ₹6182.00  Akasa Air  23:13-21:51
+6E1172   Hyderabad  → Ahmedabad  12-05-2025   Seats: 78 ₹6874.00  SpiceJet   10:26-05:15
+AI1173   Ahmedabad  → Hyderabad  24-08-2025   Seats: 70 ₹5786.00  Air India  04:26-01:10
+SG1174   Ahmedabad  → Jaipur     06-06-2025   Seats: 34 ₹5033.00  SpiceJet   04:06-11:53
+UK1175   Kolkata    → Goa        17-07-2025   Seats: 74 ₹4163.00  GoFirst    07:30-20:20
+UK1176   Pune       → Ahmedabad  14-11-2025   Seats: 28 ₹6298.00  GoFirst    09:56-00:39
+SG1177   Chennai    → Mumbai     22-04-2025   Seats: 69 ₹4446.00  GoFirst    01:29-14:51
+QP1178   Hyderabad  → Chennai    21-02-2025   Seats: 62 ₹3975.00  Air India  17:04-10:07
+G81179   Pune       → Kolkata    18-01-2025   Seats: 64 ₹5107.00  Akasa Air  20:21-07:55
+AI1180   Delhi      → Chennai    27-04-2025   Seats: 29 ₹7952.00  Air India  09:20-08:07
+QP1181   Goa        → Chennai    18-05-2025   Seats: 46 ₹6559.00  IndiGo     21:59-13:43
+SG1182   Mumbai     → Bangalore  19-02-2025   Seats: 35 ₹7603.00  IndiGo     14:07-18:20
+UK1183   Chennai    → Bangalore  26-11-2025   Seats: 54 ₹3470.00  GoFirst    10:50-02:58
+SG1184   Delhi      → Goa        22-02-2025   Seats: 63 ₹5694.00  Vistara    14:42-10:52
+QP1185   Goa        → Kolkata    15-04-2025   Seats: 29 ₹3657.00  IndiGo     10:50-18:50
+SG1186   Pune       → Delhi      28-01-2025   Seats: 73 ₹5626.00  Akasa Air  03:49-06:34
+G81187   Jaipur     → Mumbai     11-08-2025   Seats: 33 ₹6327.00  SpiceJet   01:21-10:36
+6E1188   Bangalore  → Goa        26-12-2025   Seats: 60 ₹4761.00  SpiceJet   16:13-04:27
+6E1189   Mumbai     → Goa        13-11-2025   Seats: 41 ₹6055.00  Vistara    11:44-03:20
+UK1190   Bangalore  → Kolkata    07-06-2025   Seats: 23 ₹3871.00  SpiceJet   18:43-13:02
+G81191   Bangalore  → Jaipur     27-03-2025   Seats: 70 ₹6090.00  SpiceJet   13:01-06:55
+G81192   Mumbai     → Jaipur     10-08-2025   Seats: 44 ₹3419.00  GoFirst    09:13-19:03
+6E1193   Kolkata    → Chennai    15-07-2025   Seats: 20 ₹6612.00  Air India  15:13-14:51
+SG1194   Mumbai     → Ahmedabad  07-06-2025   Seats: 77 ₹4373.00  IndiGo     21:51-12:58
+UK1195   Ahmedabad  → Pune       19-04-2025   Seats: 44 ₹6226.00  Air India  13:42-17:45
+QP1196   Hyderabad  → Bangalore  04-03-2025   Seats: 67 ₹3272.00  Vistara    02:26-21:56
+UK1197   Mumbai     → Pune       09-07-2025   Seats: 21 ₹3892.00  IndiGo     18:41-00:12
+AI1198   Goa        → Delhi      09-08-2025   Seats: 54 ₹6433.00  Air India  21:25-16:15
+UK1199   Pune       → Bangalore  04-11-2025   Seats: 44 ₹5747.00  GoFirst    12:15-11:55
+UK1200   Mumbai     → Kolkata    05-05-2025   Seats: 76 ₹3597.00  GoFirst    21:28-15:33
+AI1201   Mumbai     → Ahmedabad  13-02-2025   Seats: 20 ₹6475.00  Vistara    20:18-06:18
+UK1202   Ahmedabad  → Mumbai     22-06-2025   Seats: 74 ₹3876.00  IndiGo     12:06-08:00
+G81203   Kolkata    → Pune       08-07-2025   Seats: 26 ₹7008.00  Vistara    19:56-00:38
+6E1204   Pune       → Hyderabad  05-07-2025   Seats: 62 ₹7635.00  GoFirst    12:04-23:53
+UK1205   Pune       → Hyderabad  26-12-2025   Seats: 79 ₹6187.00  Vistara    14:17-23:37
+SG1206   Pune       → Bangalore  13-05-2025   Seats: 64 ₹3204.00  Vistara    11:00-23:40
+6E1207   Delhi      → Goa        13-07-2025   Seats: 66 ₹4189.00  SpiceJet   04:28-22:58
+UK1208   Bangalore  → Hyderabad  28-07-2025   Seats: 30 ₹3879.00  IndiGo     08:44-11:21
+UK1209   Ahmedabad  → Mumbai     23-12-2025   Seats: 75 ₹3426.00  IndiGo     03:33-00:03
+AI1210   Goa        → Mumbai     22-01-2025   Seats: 65 ₹7099.00  SpiceJet   04:26-13:31
+UK1211   Chennai    → Goa        19-08-2025   Seats: 56 ₹7878.00  Air India  15:30-02:57
+UK1212   Bangalore  → Pune       14-08-2025   Seats: 50 ₹5324.00  IndiGo     02:18-23:55
+G81213   Pune       → Mumbai     27-02-2025   Seats: 78 ₹6041.00  GoFirst    20:01-21:53
+6E1214   Bangalore  → Chennai    11-12-2025   Seats: 26 ₹3989.00  Vistara    16:05-15:32
+AI1215   Chennai    → Kolkata    13-04-2025   Seats: 65 ₹6709.00  IndiGo     23:35-10:20
+SG1216   Hyderabad  → Delhi      25-04-2025   Seats: 63 ₹4533.00  Air India  12:38-01:31
+UK1217   Jaipur     → Pune       27-09-2025   Seats: 62 ₹3141.00  GoFirst    02:21-05:46
+AI1218   Chennai    → Delhi      26-02-2025   Seats: 29 ₹4301.00  Vistara    00:11-01:55
+UK1219   Bangalore  → Jaipur     12-11-2025   Seats: 47 ₹3310.00  Air India  06:33-12:49
+SG1220   Kolkata    → Ahmedabad  26-04-2025   Seats: 46 ₹3231.00  Akasa Air  16:24-07:33
+AI1221   Kolkata    → Goa        21-05-2025   Seats: 36 ₹4681.00  Air India  07:16-13:26
+UK1222   Jaipur     → Delhi      12-07-2025   Seats: 75 ₹5103.00  SpiceJet   15:45-10:19
+6E1223   Pune       → Mumbai     21-05-2025   Seats: 53 ₹3398.00  GoFirst    20:28-20:28
+6E1224   Chennai    → Goa        03-12-2025   Seats: 62 ₹3653.00  SpiceJet   14:19-06:52
+UK1225   Mumbai     → Bangalore  06-01-2025   Seats: 57 ₹3384.00  Air India  20:26-19:27
+QP1226   Pune       → Goa        14-10-2025   Seats: 58 ₹6951.00  SpiceJet   06:22-23:53
+QP1227   Pune       → Goa        03-04-2025   Seats: 78 ₹7782.00  Vistara    19:17-17:34
+UK1228   Kolkata    → Goa        01-01-2025   Seats: 62 ₹6665.00  SpiceJet   01:46-04:15
+UK1229   Hyderabad  → Mumbai     28-01-2025   Seats: 59 ₹7511.00  SpiceJet   03:43-12:18
+SG1230   Chennai    → Bangalore  06-03-2025   Seats: 43 ₹3344.00  SpiceJet   13:53-05:54
+SG1231   Delhi      → Hyderabad  21-02-2025   Seats: 49 ₹7556.00  GoFirst    12:37-08:36
+G81232   Mumbai     → Delhi      02-01-2025   Seats: 43 ₹4081.00  GoFirst    02:01-06:23
+QP1233   Mumbai     → Kolkata    08-04-2025   Seats: 64 ₹6352.00  GoFirst    13:22-22:54
+G81234   Pune       → Bangalore  23-01-2025   Seats: 28 ₹4125.00  IndiGo     08:09-03:36
+6E1235   Jaipur     → Mumbai     03-04-2025   Seats: 27 ₹3217.00  IndiGo     10:49-22:59
+SG1236   Bangalore  → Goa        08-11-2025   Seats: 71 ₹3214.00  Air India  10:44-18:14
+AI1237   Jaipur     → Goa        04-02-2025   Seats: 60 ₹6351.00  Akasa Air  13:02-06:38
+AI1238   Hyderabad  → Chennai    27-04-2025   Seats: 66 ₹3929.00  Air India  15:53-09:55
+6E1239   Hyderabad  → Kolkata    11-12-2025   Seats: 23 ₹6194.00  IndiGo     20:17-15:30
+6E1240   Pune       → Hyderabad  05-08-2025   Seats: 33 ₹5078.00  Akasa Air  18:57-05:34
+AI1241   Pune       → Kolkata    26-03-2025   Seats: 52 ₹4967.00  GoFirst    23:49-22:22
+6E1242   Bangalore  → Kolkata    06-08-2025   Seats: 38 ₹7832.00  Air India  06:45-00:16
+AI1243   Bangalore  → Hyderabad  09-03-2025   Seats: 56 ₹6678.00  SpiceJet   06:26-08:27
+SG1244   Pune       → Jaipur     21-06-2025   Seats: 74 ₹6223.00  IndiGo     14:22-00:54
+QP1245   Chennai    → Pune       05-10-2025   Seats: 20 ₹4909.00  IndiGo     14:10-07:09
+G81246   Hyderabad  → Chennai    20-04-2025   Seats: 34 ₹3305.00  Vistara    12:19-18:01
+QP1247   Kolkata    → Jaipur     08-11-2025   Seats: 30 ₹5966.00  Akasa Air  03:20-01:23
+SG1248   Kolkata    → Jaipur     13-09-2025   Seats: 50 ₹4156.00  GoFirst    08:37-19:39
+QP1249   Goa        → Chennai    03-02-2025   Seats: 58 ₹4058.00  Vistara    01:13-00:56
+UK1250   Ahmedabad  → Goa        05-07-2025   Seats: 42 ₹6576.00  Air India  21:54-17:15
+SG1251   Delhi      → Bangalore  14-11-2025   Seats: 46 ₹4973.00  SpiceJet   06:53-03:01
+UK1252   Mumbai     → Ahmedabad  03-01-2025   Seats: 47 ₹4417.00  IndiGo     13:29-00:08
+UK1253   Ahmedabad  → Mumbai     28-04-2025   Seats: 72 ₹7376.00  Akasa Air  06:11-14:11
+QP1254   Ahmedabad  → Jaipur     22-10-2025   Seats: 23 ₹5735.00  Vistara    20:28-18:11
+6E1255   Pune       → Hyderabad  16-08-2025   Seats: 57 ₹7255.00  Akasa Air  20:03-20:05
+G81256   Goa        → Chennai    28-01-2025   Seats: 22 ₹5329.00  Vistara    11:31-01:09
+6E1257   Kolkata    → Chennai    01-10-2025   Seats: 25 ₹3625.00  Vistara    21:14-00:20
+QP1258   Delhi      → Pune       24-12-2025   Seats: 22 ₹6434.00  IndiGo     11:07-14:47
+6E1259   Delhi      → Chennai    09-02-2025   Seats: 42 ₹7568.00  SpiceJet   08:33-12:19
+6E1260   Hyderabad  → Kolkata    09-01-2025   Seats: 31 ₹7396.00  SpiceJet   19:01-20:09
+UK1261   Delhi      → Chennai    02-09-2025   Seats: 36 ₹6600.00  Akasa Air  22:24-09:49
+AI1262   Pune       → Chennai    23-03-2025   Seats: 58 ₹4537.00  IndiGo     09:53-09:12
+AI1263   Jaipur     → Mumbai     22-10-2025   Seats: 47 ₹4578.00  GoFirst    23:15-10:01
+QP1264   Ahmedabad  → Jaipur     04-11-2025   Seats: 54 ₹5760.00  GoFirst    09:39-04:40
+UK1265   Pune       → Jaipur     25-09-2025   Seats: 26 ₹6113.00  Vistara    00:04-06:52
+SG1266   Mumbai     → Delhi      21-08-2025   Seats: 74 ₹4630.00  IndiGo     23:19-21:43
+AI1267   Goa        → Pune       18-01-2025   Seats: 77 ₹3658.00  Air India  13:01-14:57
+AI1268   Hyderabad  → Kolkata    06-12-2025   Seats: 25 ₹4726.00  Akasa Air  16:20-21:34
+QP1269   Bangalore  → Goa        16-07-2025   Seats: 54 ₹7299.00  IndiGo     22:25-06:25
+UK1270   Goa        → Ahmedabad  19-03-2025   Seats: 61 ₹3515.00  GoFirst    06:14-16:58
+QP1271   Kolkata    → Mumbai     15-08-2025   Seats: 73 ₹7612.00  Air India  11:18-00:27
+SG1272   Pune       → Ahmedabad  09-12-2025   Seats: 78 ₹3731.00  IndiGo     02:03-03:07
+UK1273   Goa        → Bangalore  07-01-2025   Seats: 68 ₹3633.00  Vistara    09:12-21:59
+G81274   Kolkata    → Ahmedabad  15-06-2025   Seats: 51 ₹7116.00  SpiceJet   08:03-14:15
+G81275   Ahmedabad  → Bangalore  04-09-2025   Seats: 76 ₹6709.00  Air India  12:35-13:02
+SG1276   Hyderabad  → Ahmedabad  14-03-2025   Seats: 29 ₹6913.00  IndiGo     22:50-20:06
+SG1277   Mumbai     → Goa        24-12-2025   Seats: 47 ₹7134.00  IndiGo     12:20-18:31
+AI1278   Chennai    → Bangalore  22-05-2025   Seats: 72 ₹5061.00  Air India  06:28-07:02
+G81279   Delhi      → Mumbai     25-08-2025   Seats: 32 ₹5806.00  Vistara    01:23-17:18
+QP1280   Goa        → Kolkata    08-12-2025   Seats: 77 ₹7278.00  IndiGo     10:57-07:08
+6E1281   Bangalore  → Ahmedabad  26-07-2025   Seats: 35 ₹4721.00  Air India  21:49-23:11
+6E1282   Ahmedabad  → Chennai    10-05-2025   Seats: 30 ₹6519.00  Vistara    22:39-18:21
+G81283   Kolkata    → Bangalore  25-05-2025   Seats: 43 ₹4667.00  Akasa Air  11:26-02:29
+SG1284   Jaipur     → Ahmedabad  18-01-2025   Seats: 52 ₹7731.00  IndiGo     12:29-06:53
+G81285   Chennai    → Ahmedabad  09-02-2025   Seats: 29 ₹4940.00  SpiceJet   09:51-22:27
+AI1286   Goa        → Hyderabad  23-11-2025   Seats: 60 ₹7980.00  SpiceJet   10:28-02:23
+G81287   Jaipur     → Hyderabad  12-12-2025   Seats: 30 ₹7462.00  SpiceJet   00:26-00:08
+6E1288   Hyderabad  → Mumbai     22-10-2025   Seats: 51 ₹6557.00  SpiceJet   22:04-22:30
+G81289   Mumbai     → Delhi      21-11-2025   Seats: 25 ₹7834.00  Air India  14:43-01:40
+AI1290   Pune       → Goa        28-02-2025   Seats: 53 ₹7555.00  GoFirst    16:30-23:23
+QP1291   Goa        → Mumbai     03-04-2025   Seats: 32 ₹5593.00  SpiceJet   05:18-00:39
+AI1292   Bangalore  → Jaipur     04-07-2025   Seats: 70 ₹7005.00  GoFirst    02:03-15:55
+AI1293   Jaipur     → Delhi      12-06-2025   Seats: 22 ₹5463.00  GoFirst    07:54-07:00
+G81294   Ahmedabad  → Goa        10-06-2025   Seats: 42 ₹5379.00  Vistara    06:24-09:09
+QP1295   Bangalore  → Hyderabad  15-10-2025   Seats: 58 ₹6874.00  SpiceJet   17:40-02:14
+UK1296   Hyderabad  → Jaipur     10-04-2025   Seats: 44 ₹3866.00  Air India  04:46-02:23
+UK1297   Chennai    → Goa        16-01-2025   Seats: 70 ₹4242.00  Vistara    08:40-00:00
+6E1298   Chennai    → Pune       16-09-2025   Seats: 44 ₹5221.00  Air India  09:54-09:20
+SG1299   Pune       → Hyderabad  20-01-2025   Seats: 42 ₹4921.00  SpiceJet   07:13-16:43
+UK1300   Kolkata    → Pune       14-01-2025   Seats: 21 ₹4692.00  Akasa Air  09:36-17:21
+QP1301   Ahmedabad  → Bangalore  02-01-2025   Seats: 71 ₹5210.00  Vistara    08:12-14:34
+SG1302   Mumbai     → Ahmedabad  03-10-2025   Seats: 27 ₹5660.00  Air India  18:11-11:25
+G81303   Pune       → Delhi      04-06-2025   Seats: 29 ₹5032.00  SpiceJet   20:49-03:37
+QP1304   Jaipur     → Chennai    05-03-2025   Seats: 22 ₹5309.00  Akasa Air  08:33-06:05
+AI1305   Mumbai     → Hyderabad  09-02-2025   Seats: 44 ₹6910.00  GoFirst    17:11-19:01
+6E1306   Kolkata    → Ahmedabad  21-09-2025   Seats: 49 ₹4332.00  SpiceJet   17:02-19:22
+UK1307   Hyderabad  → Ahmedabad  19-10-2025   Seats: 78 ₹3511.00  Vistara    11:40-01:24
+UK1308   Bangalore  → Ahmedabad  23-02-2025   Seats: 44 ₹6956.00  SpiceJet   11:11-01:39
+UK1309   Jaipur     → Goa        04-02-2025   Seats: 63 ₹7185.00  GoFirst    00:40-12:19
+UK1310   Kolkata    → Jaipur     24-08-2025   Seats: 71 ₹7580.00  GoFirst    10:53-06:21
+UK1311   Mumbai     → Pune       13-02-2025   Seats: 28 ₹6346.00  Vistara    04:37-04:46
+UK1312   Goa        → Chennai    28-03-2025   Seats: 69 ₹3484.00  SpiceJet   00:38-05:42
+AI1313   Goa        → Kolkata    15-07-2025   Seats: 66 ₹5092.00  Vistara    19:10-12:46
+SG1314   Goa        → Ahmedabad  26-04-2025   Seats: 76 ₹6046.00  SpiceJet   20:52-08:15
+QP1315   Ahmedabad  → Jaipur     18-04-2025   Seats: 70 ₹3730.00  SpiceJet   05:08-00:55
+SG1316   Pune       → Mumbai     10-02-2025   Seats: 50 ₹5446.00  SpiceJet   22:39-06:42
+QP1317   Mumbai     → Pune       07-05-2025   Seats: 21 ₹5569.00  SpiceJet   10:52-23:23
+UK1318   Bangalore  → Hyderabad  25-04-2025   Seats: 23 ₹4499.00  IndiGo     23:34-04:54
+QP1319   Mumbai     → Chennai    16-02-2025   Seats: 69 ₹5837.00  IndiGo     14:25-21:20
+SG1320   Jaipur     → Mumbai     17-05-2025   Seats: 57 ₹4041.00  Vistara    15:07-07:08
+AI1321   Mumbai     → Goa        03-06-2025   Seats: 27 ₹7978.00  GoFirst    22:32-16:15
+G81322   Delhi      → Jaipur     25-12-2025   Seats: 22 ₹4011.00  IndiGo     20:51-11:29
+6E1323   Mumbai     → Kolkata    20-11-2025   Seats: 45 ₹5884.00  Vistara    14:41-10:12
+6E1324   Ahmedabad  → Jaipur     25-08-2025   Seats: 46 ₹7950.00  IndiGo     11:56-08:57
+UK1325   Goa        → Delhi      01-08-2025   Seats: 45 ₹5665.00  Vistara    18:23-10:51
+6E1326   Delhi      → Hyderabad  04-09-2025   Seats: 67 ₹6237.00  Air India  23:27-20:12
+QP1327   Delhi      → Pune       13-06-2025   Seats: 30 ₹4362.00  Vistara    05:53-16:59
+AI1328   Kolkata    → Chennai    25-01-2025   Seats: 46 ₹4260.00  GoFirst    14:04-08:06
+G81329   Hyderabad  → Goa        07-12-2025   Seats: 54 ₹4303.00  SpiceJet   14:54-04:26
+AI1330   Pune       → Mumbai     02-09-2025   Seats: 48 ₹5427.00  Vistara    06:44-22:08
+QP1331   Delhi      → Kolkata    26-08-2025   Seats: 27 ₹3156.00  IndiGo     04:00-10:27
+QP1332   Pune       → Hyderabad  13-04-2025   Seats: 63 ₹5760.00  Vistara    00:23-19:33
+G81333   Ahmedabad  → Chennai    04-10-2025   Seats: 59 ₹5766.00  IndiGo     02:27-09:11
+G81334   Bangalore  → Jaipur     06-06-2025   Seats: 35 ₹4584.00  SpiceJet   09:22-15:29
+6E1335   Kolkata    → Mumbai     04-07-2025   Seats: 37 ₹3501.00  IndiGo     05:21-00:54
+AI1336   Mumbai     → Chennai    24-05-2025   Seats: 78 ₹3205.00  Vistara    12:45-01:20
+AI1337   Delhi      → Goa        09-12-2025   Seats: 42 ₹3406.00  IndiGo     16:25-08:10
+6E1338   Ahmedabad  → Pune       15-09-2025   Seats: 43 ₹7460.00  IndiGo     19:04-02:05
+6E1339   Kolkata    → Goa        16-08-2025   Seats: 36 ₹4941.00  Vistara    00:55-17:34
+QP1340   Chennai    → Mumbai     08-10-2025   Seats: 79 ₹4267.00  SpiceJet   20:53-19:13
+SG1341   Pune       → Mumbai     10-05-2025   Seats: 70 ₹6240.00  GoFirst    12:44-23:25
+UK1342   Chennai    → Delhi      10-11-2025   Seats: 33 ₹6145.00  Air India  09:47-07:27
+QP1343   Kolkata    → Chennai    21-09-2025   Seats: 58 ₹6888.00  SpiceJet   04:47-09:42
+6E1344   Delhi      → Kolkata    07-01-2025   Seats: 40 ₹3528.00  Akasa Air  16:38-17:33
+UK1345   Bangalore  → Goa        15-08-2025   Seats: 37 ₹4570.00  IndiGo     03:56-06:39
+SG1346   Pune       → Ahmedabad  07-01-2025   Seats: 69 ₹5046.00  Akasa Air  01:25-23:36
+AI1347   Delhi      → Ahmedabad  27-07-2025   Seats: 73 ₹5086.00  GoFirst    14:04-16:08
+SG1348   Chennai    → Delhi      10-10-2025   Seats: 30 ₹5985.00  SpiceJet   22:48-13:00
+UK1349   Ahmedabad  → Pune       11-11-2025   Seats: 61 ₹3114.00  Air India  17:25-04:31
+G81350   Bangalore  → Mumbai     15-09-2025   Seats: 39 ₹4663.00  Akasa Air  12:46-11:11
+SG1351   Chennai    → Jaipur     26-08-2025   Seats: 31 ₹7908.00  SpiceJet   09:41-14:43
+UK1352   Bangalore  → Delhi      28-12-2025   Seats: 76 ₹6764.00  Akasa Air  16:47-23:28
+G81353   Delhi      → Ahmedabad  03-09-2025   Seats: 55 ₹3110.00  Vistara    06:33-08:06
+6E1354   Jaipur     → Delhi      14-10-2025   Seats: 73 ₹3448.00  IndiGo     15:20-15:46
+AI1355   Hyderabad  → Goa        26-06-2025   Seats: 29 ₹4264.00  GoFirst    21:52-02:50
+6E1356   Pune       → Delhi      21-07-2025   Seats: 48 ₹7821.00  IndiGo     06:00-01:53
+6E1357   Goa        → Hyderabad  09-08-2025   Seats: 24 ₹5338.00  Air India  15:07-13:34
+SG1358   Chennai    → Mumbai     04-11-2025   Seats: 55 ₹6064.00  IndiGo     09:51-13:28
+6E1359   Delhi      → Goa        23-03-2025   Seats: 78 ₹5820.00  Air India  18:10-21:52
+UK1360   Chennai    → Ahmedabad  21-09-2025   Seats: 42 ₹4471.00  Air India  18:14-20:43
+UK1361   Bangalore  → Kolkata    12-11-2025   Seats: 43 ₹6091.00  IndiGo     17:33-18:33
+6E1362   Kolkata    → Goa        12-05-2025   Seats: 78 ₹7955.00  GoFirst    18:29-03:24
+SG1363   Mumbai     → Bangalore  27-12-2025   Seats: 65 ₹7563.00  GoFirst    22:47-04:31
+6E1364   Chennai    → Jaipur     01-11-2025   Seats: 79 ₹6895.00  IndiGo     00:50-00:18
+G81365   Mumbai     → Goa        16-05-2025   Seats: 61 ₹3495.00  GoFirst    00:31-14:38
+UK1366   Kolkata    → Goa        20-10-2025   Seats: 69 ₹4175.00  Vistara    06:09-02:18
+SG1367   Jaipur     → Kolkata    02-01-2025   Seats: 57 ₹3709.00  SpiceJet   13:02-21:12
+6E1368   Goa        → Kolkata    10-03-2025   Seats: 32 ₹3770.00  GoFirst    02:09-11:30
+6E1369   Hyderabad  → Jaipur     12-02-2025   Seats: 30 ₹7907.00  GoFirst    16:12-01:46
+6E1370   Bangalore  → Mumbai     16-07-2025   Seats: 79 ₹6537.00  Akasa Air  01:38-08:21
+6E1371   Kolkata    → Jaipur     06-03-2025   Seats: 23 ₹3085.00  Akasa Air  11:38-09:05
+AI1372   Ahmedabad  → Pune       18-05-2025   Seats: 35 ₹5647.00  GoFirst    20:02-22:53
+SG1373   Bangalore  → Jaipur     23-06-2025   Seats: 79 ₹7509.00  IndiGo     20:51-18:13
+QP1374   Jaipur     → Chennai    03-10-2025   Seats: 24 ₹4544.00  Akasa Air  06:52-06:20
+G81375   Jaipur     → Bangalore  08-11-2025   Seats: 45 ₹3785.00  GoFirst    03:29-00:34
+6E1376   Kolkata    → Chennai    24-01-2025   Seats: 55 ₹6869.00  GoFirst    22:44-13:19
+AI1377   Chennai    → Pune       01-05-2025   Seats: 63 ₹7962.00  Vistara    17:35-18:57
+UK1378   Mumbai     → Goa        13-08-2025   Seats: 60 ₹7820.00  IndiGo     02:29-03:04
+SG1379   Kolkata    → Ahmedabad  18-03-2025   Seats: 23 ₹7495.00  Akasa Air  16:54-11:39
+6E1380   Mumbai     → Pune       27-04-2025   Seats: 34 ₹6186.00  IndiGo     01:42-02:47
+G81381   Jaipur     → Goa        03-09-2025   Seats: 26 ₹3599.00  Vistara    06:08-23:15
+AI1382   Pune       → Hyderabad  22-03-2025   Seats: 26 ₹7888.00  IndiGo     21:48-07:39
+SG1383   Ahmedabad  → Delhi      19-06-2025   Seats: 74 ₹6174.00  Air India  09:46-10:45
+6E1384   Chennai    → Hyderabad  19-12-2025   Seats: 34 ₹7117.00  Akasa Air  23:23-21:00
+UK1385   Pune       → Bangalore  24-09-2025   Seats: 33 ₹6508.00  Vistara    07:02-13:54
+QP1386   Jaipur     → Hyderabad  09-06-2025   Seats: 44 ₹4673.00  Akasa Air  13:15-18:47
+G81387   Pune       → Chennai    07-08-2025   Seats: 28 ₹5786.00  IndiGo     10:48-03:32
+6E1388   Bangalore  → Ahmedabad  25-10-2025   Seats: 38 ₹3846.00  SpiceJet   11:45-11:17
+G81389   Delhi      → Ahmedabad  01-03-2025   Seats: 36 ₹7955.00  Akasa Air  05:14-00:05
+QP1390   Bangalore  → Chennai    02-01-2025   Seats: 57 ₹3145.00  IndiGo     18:12-20:00
+AI1391   Delhi      → Hyderabad  13-05-2025   Seats: 62 ₹6140.00  Vistara    04:05-19:41
+UK1392   Ahmedabad  → Chennai    24-11-2025   Seats: 40 ₹4471.00  SpiceJet   12:54-08:59
+QP1393   Pune       → Kolkata    27-02-2025   Seats: 56 ₹6588.00  GoFirst    06:43-09:43
+QP1394   Chennai    → Goa        15-12-2025   Seats: 37 ₹7240.00  Vistara    00:40-13:36
+6E1395   Jaipur     → Bangalore  25-12-2025   Seats: 69 ₹6179.00  Air India  18:13-09:12
+G81396   Chennai    → Bangalore  21-02-2025   Seats: 65 ₹6237.00  GoFirst    02:27-11:04
+G81397   Hyderabad  → Jaipur     05-04-2025   Seats: 62 ₹3420.00  IndiGo     19:04-05:38
+6E1398   Delhi      → Pune       04-11-2025   Seats: 51 ₹6521.00  GoFirst    19:03-09:27
+QP1399   Delhi      → Ahmedabad  13-04-2025   Seats: 45 ₹5819.00  Vistara    04:36-08:24
+AI1400   Hyderabad  → Pune       10-07-2025   Seats: 44 ₹3106.00  SpiceJet   19:46-22:45
+SG1401   Bangalore  → Mumbai     17-06-2025   Seats: 73 ₹7289.00  IndiGo     18:35-18:46
+AI1402   Hyderabad  → Mumbai     18-09-2025   Seats: 33 ₹3222.00  SpiceJet   05:12-04:04
+6E1403   Mumbai     → Jaipur     17-01-2025   Seats: 48 ₹4651.00  IndiGo     13:57-02:41
+QP1404   Goa        → Delhi      18-07-2025   Seats: 71 ₹5739.00  Akasa Air  16:43-16:58
+QP1405   Kolkata    → Hyderabad  18-12-2025   Seats: 55 ₹7200.00  IndiGo     04:20-20:29
+AI1406   Goa        → Delhi      19-04-2025   Seats: 24 ₹3528.00  Vistara    06:09-19:46
+6E1407   Hyderabad  → Bangalore  19-11-2025   Seats: 61 ₹5808.00  Air India  03:42-10:07
+G81408   Mumbai     → Pune       10-01-2025   Seats: 29 ₹4385.00  IndiGo     10:15-20:44
+AI1409   Bangalore  → Hyderabad  11-03-2025   Seats: 52 ₹5878.00  GoFirst    12:35-12:42
+G81410   Kolkata    → Pune       12-04-2025   Seats: 75 ₹6056.00  Akasa Air  19:07-11:08
+SG1411   Goa        → Hyderabad  02-01-2025   Seats: 59 ₹5363.00  Vistara    09:44-14:55
+UK1412   Pune       → Delhi      24-03-2025   Seats: 21 ₹7878.00  Air India  07:44-17:34
+UK1413   Delhi      → Jaipur     24-11-2025   Seats: 61 ₹6496.00  IndiGo     12:24-20:59
+AI1414   Ahmedabad  → Mumbai     19-10-2025   Seats: 26 ₹3818.00  IndiGo     08:42-03:32
+UK1415   Mumbai     → Jaipur     17-01-2025   Seats: 22 ₹6137.00  Air India  00:10-13:41
+G81416   Mumbai     → Bangalore  20-07-2025   Seats: 57 ₹6236.00  SpiceJet   21:59-15:33
+6E1417   Bangalore  → Kolkata    06-02-2025   Seats: 67 ₹7058.00  Air India  14:18-07:57
+G81418   Bangalore  → Ahmedabad  14-02-2025   Seats: 49 ₹7636.00  Air India  14:29-05:05
+SG1419   Mumbai     → Bangalore  12-06-2025   Seats: 53 ₹3411.00  SpiceJet   08:52-20:59
+QP1420   Jaipur     → Bangalore  09-07-2025   Seats: 24 ₹5597.00  IndiGo     13:39-18:15
+QP1421   Goa        → Chennai    12-11-2025   Seats: 66 ₹3347.00  Akasa Air  07:15-00:08
+G81422   Jaipur     → Hyderabad  23-09-2025   Seats: 68 ₹3275.00  Vistara    22:33-13:43
+QP1423   Ahmedabad  → Mumbai     03-07-2025   Seats: 31 ₹7549.00  Akasa Air  13:48-07:48
+AI1424   Ahmedabad  → Pune       21-05-2025   Seats: 45 ₹4875.00  SpiceJet   02:28-23:42
+QP1425   Jaipur     → Bangalore  12-08-2025   Seats: 20 ₹7375.00  Akasa Air  14:04-22:06
+QP1426   Hyderabad  → Pune       01-01-2025   Seats: 33 ₹5402.00  Air India  02:07-19:55
+6E1427   Bangalore  → Chennai    11-04-2025   Seats: 53 ₹4125.00  Akasa Air  18:08-05:45
+G81428   Jaipur     → Pune       11-06-2025   Seats: 69 ₹5931.00  GoFirst    19:58-08:46
+6E1429   Delhi      → Mumbai     02-04-2025   Seats: 50 ₹4226.00  Air India  14:24-03:24
+AI1430   Delhi      → Hyderabad  25-12-2025   Seats: 72 ₹7974.00  SpiceJet   09:48-22:30
+G81431   Jaipur     → Kolkata    01-11-2025   Seats: 74 ₹3522.00  GoFirst    13:58-16:14
+SG1432   Chennai    → Ahmedabad  10-05-2025   Seats: 75 ₹3100.00  IndiGo     18:05-15:43
+G81433   Hyderabad  → Ahmedabad  09-05-2025   Seats: 40 ₹7703.00  Akasa Air  05:12-05:32
+G81434   Delhi      → Goa        22-08-2025   Seats: 76 ₹7442.00  SpiceJet   11:22-07:33
+AI1435   Kolkata    → Hyderabad  03-02-2025   Seats: 27 ₹5613.00  Akasa Air  10:51-16:55
+6E1436   Chennai    → Delhi      08-09-2025   Seats: 25 ₹7936.00  GoFirst    11:41-09:20
+AI1437   Mumbai     → Kolkata    04-08-2025   Seats: 44 ₹7851.00  Akasa Air  17:59-18:18
+6E1438   Bangalore  → Mumbai     12-03-2025   Seats: 24 ₹3924.00  GoFirst    12:40-12:26
+6E1439   Hyderabad  → Pune       28-01-2025   Seats: 33 ₹7451.00  Akasa Air  08:18-16:41
+AI1440   Jaipur     → Bangalore  20-01-2025   Seats: 37 ₹4221.00  SpiceJet   00:48-07:33
+UK1441   Delhi      → Jaipur     25-03-2025   Seats: 77 ₹3556.00  GoFirst    05:14-14:50
+UK1442   Hyderabad  → Mumbai     08-07-2025   Seats: 38 ₹5655.00  Air India  05:33-21:52
+AI1443   Pune       → Bangalore  13-01-2025   Seats: 57 ₹3837.00  IndiGo     10:27-20:26
+QP1444   Jaipur     → Ahmedabad  21-09-2025   Seats: 21 ₹4868.00  Vistara    16:57-09:33
+AI1445   Hyderabad  → Mumbai     09-06-2025   Seats: 72 ₹7072.00  Air India  18:17-17:06
+G81446   Pune       → Jaipur     01-10-2025   Seats: 49 ₹6142.00  Air India  03:44-02:14
+QP1447   Bangalore  → Chennai    26-01-2025   Seats: 53 ₹5488.00  IndiGo     20:28-18:51
+UK1448   Ahmedabad  → Goa        08-10-2025   Seats: 24 ₹5883.00  Air India  15:14-06:04
+QP1449   Mumbai     → Delhi      22-12-2025   Seats: 55 ₹3460.00  SpiceJet   14:34-18:15
+6E1450   Delhi      → Goa        20-06-2025   Seats: 77 ₹5825.00  Akasa Air  00:49-17:52
+UK1451   Pune       → Delhi      26-10-2025   Seats: 59 ₹4419.00  GoFirst    10:21-09:10
+QP1452   Ahmedabad  → Hyderabad  27-11-2025   Seats: 29 ₹3632.00  IndiGo     07:45-14:33
+UK1453   Hyderabad  → Goa        23-05-2025   Seats: 67 ₹7590.00  Vistara    04:19-08:38
+6E1454   Chennai    → Hyderabad  28-07-2025   Seats: 60 ₹4309.00  Akasa Air  02:07-15:24
+UK1455   Delhi      → Mumbai     17-06-2025   Seats: 74 ₹7159.00  GoFirst    05:30-16:39
+AI1456   Hyderabad  → Ahmedabad  13-12-2025   Seats: 36 ₹6587.00  Vistara    23:48-08:16
+AI1457   Pune       → Hyderabad  28-07-2025   Seats: 43 ₹5627.00  Vistara    02:00-14:42
+6E1458   Pune       → Bangalore  25-04-2025   Seats: 52 ₹7172.00  Akasa Air  01:03-19:40
+QP1459   Delhi      → Bangalore  04-11-2025   Seats: 79 ₹7752.00  Vistara    01:12-07:24
+SG1460   Chennai    → Kolkata    05-05-2025   Seats: 36 ₹6506.00  SpiceJet   01:04-20:36
+6E1461   Goa        → Chennai    28-01-2025   Seats: 74 ₹5569.00  Akasa Air  19:32-11:32
+QP1462   Delhi      → Hyderabad  07-11-2025   Seats: 76 ₹4410.00  SpiceJet   12:13-11:26
+AI1463   Ahmedabad  → Hyderabad  20-10-2025   Seats: 60 ₹4109.00  Air India  07:47-17:18
+G81464   Delhi      → Goa        17-09-2025   Seats: 43 ₹6195.00  IndiGo     20:41-09:57
+UK1465   Delhi      → Kolkata    22-09-2025   Seats: 71 ₹6034.00  IndiGo     00:00-03:05
+QP1466   Hyderabad  → Ahmedabad  28-03-2025   Seats: 64 ₹7014.00  IndiGo     14:35-02:54
+SG1467   Chennai    → Delhi      27-04-2025   Seats: 54 ₹3334.00  Air India  03:17-14:09
+6E1468   Hyderabad  → Mumbai     26-09-2025   Seats: 69 ₹4143.00  SpiceJet   08:55-10:51
+UK1469   Ahmedabad  → Bangalore  24-07-2025   Seats: 39 ₹3399.00  GoFirst    07:28-00:36
+AI1470   Pune       → Hyderabad  17-08-2025   Seats: 67 ₹4425.00  SpiceJet   23:18-16:13
+QP1471   Bangalore  → Hyderabad  03-12-2025   Seats: 70 ₹6289.00  IndiGo     04:54-08:07
+UK1472   Hyderabad  → Jaipur     22-02-2025   Seats: 36 ₹6052.00  Akasa Air  00:41-23:52
+QP1473   Mumbai     → Chennai    14-10-2025   Seats: 33 ₹4967.00  Akasa Air  22:15-18:57
+AI1474   Mumbai     → Bangalore  19-01-2025   Seats: 61 ₹6314.00  Air India  12:41-16:45
+6E1475   Bangalore  → Delhi      08-05-2025   Seats: 71 ₹3223.00  Akasa Air  23:07-18:41
+G81476   Kolkata    → Hyderabad  18-08-2025   Seats: 53 ₹3499.00  Akasa Air  18:39-02:48
+UK1477   Mumbai     → Kolkata    09-07-2025   Seats: 46 ₹3425.00  Akasa Air  17:37-05:55
+G81478   Jaipur     → Delhi      12-10-2025   Seats: 69 ₹5703.00  Vistara    02:23-11:11
+AI1479   Bangalore  → Delhi      19-04-2025   Seats: 35 ₹5932.00  Akasa Air  09:23-22:06
+UK1480   Kolkata    → Goa        28-10-2025   Seats: 67 ₹3067.00  IndiGo     08:01-19:26
+AI1481   Pune       → Delhi      20-07-2025   Seats: 29 ₹5571.00  Vistara    01:28-17:27
+AI1482   Jaipur     → Mumbai     02-07-2025   Seats: 37 ₹7878.00  Air India  13:47-12:28
+AI1483   Kolkata    → Pune       25-11-2025   Seats: 60 ₹3226.00  Air India  06:03-01:03
+AI1484   Ahmedabad  → Pune       16-11-2025   Seats: 31 ₹5677.00  Air India  03:13-04:13
+SG1485   Goa        → Jaipur     24-02-2025   Seats: 58 ₹3979.00  Akasa Air  10:50-08:27
+QP1486   Goa        → Chennai    17-05-2025   Seats: 71 ₹5346.00  GoFirst    01:28-02:34
+AI1487   Jaipur     → Hyderabad  10-11-2025   Seats: 79 ₹3095.00  Vistara    16:34-10:05
+QP1488   Pune       → Mumbai     27-04-2025   Seats: 21 ₹3302.00  SpiceJet   16:11-03:02
+AI1489   Delhi      → Ahmedabad  04-11-2025   Seats: 27 ₹5680.00  Vistara    07:17-23:29
+UK1490   Hyderabad  → Delhi      09-12-2025   Seats: 50 ₹5410.00  SpiceJet   03:33-03:55
+G81491   Pune       → Kolkata    23-07-2025   Seats: 74 ₹5642.00  IndiGo     14:09-12:26
+UK1492   Bangalore  → Ahmedabad  07-06-2025   Seats: 42 ₹6003.00  SpiceJet   02:47-21:28
+QP1493   Pune       → Kolkata    24-12-2025   Seats: 36 ₹3306.00  Vistara    17:21-13:23
+AI1494   Pune       → Kolkata    27-07-2025   Seats: 59 ₹4506.00  SpiceJet   23:06-02:05
+SG1495   Delhi      → Jaipur     14-10-2025   Seats: 62 ₹6021.00  IndiGo     10:44-03:25
+SG1496   Bangalore  → Pune       11-07-2025   Seats: 66 ₹4845.00  Akasa Air  22:21-07:39
+6E1497   Goa        → Chennai    25-03-2025   Seats: 67 ₹3798.00  SpiceJet   06:19-11:50
+6E1498   Mumbai     → Chennai    13-11-2025   Seats: 68 ₹5716.00  GoFirst    23:49-01:20
+6E1499   Bangalore  → Kolkata    13-10-2025   Seats: 68 ₹7701.00  GoFirst    03:32-09:59
+UK1500   Ahmedabad  → Mumbai     24-05-2025   Seats: 37 ₹4759.00  SpiceJet   13:17-21:20
+AI1501   Bangalore  → Chennai    10-03-2025   Seats: 20 ₹4601.00  IndiGo     08:40-08:54
+QP1502   Hyderabad  → Pune       04-04-2025   Seats: 47 ₹4188.00  Vistara    15:29-03:04
+QP1503   Delhi      → Ahmedabad  08-05-2025   Seats: 68 ₹5547.00  Vistara    04:54-02:31
+SG1504   Ahmedabad  → Pune       10-02-2025   Seats: 66 ₹3643.00  Akasa Air  16:53-09:57
+SG1505   Pune       → Kolkata    16-12-2025   Seats: 66 ₹3483.00  GoFirst    03:47-12:10
+QP1506   Delhi      → Mumbai     25-02-2025   Seats: 44 ₹4382.00  IndiGo     18:11-23:55
+UK1507   Bangalore  → Hyderabad  25-11-2025   Seats: 48 ₹5419.00  Air India  03:18-23:19
+6E1508   Kolkata    → Ahmedabad  04-05-2025   Seats: 72 ₹6063.00  GoFirst    08:28-03:06
+G81509   Pune       → Chennai    08-01-2025   Seats: 60 ₹5577.00  Akasa Air  05:08-11:33
+AI1510   Chennai    → Bangalore  17-10-2025   Seats: 42 ₹6579.00  Air India  14:42-10:29
+AI1511   Mumbai     → Goa        20-02-2025   Seats: 47 ₹5017.00  Air India  17:33-11:49
+AI1512   Jaipur     → Mumbai     12-11-2025   Seats: 55 ₹6346.00  Vistara    04:56-14:46
+6E1513   Mumbai     → Ahmedabad  11-07-2025   Seats: 29 ₹3876.00  Vistara    20:37-14:09
+SG1514   Ahmedabad  → Goa        24-11-2025   Seats: 63 ₹6861.00  GoFirst    19:50-09:40
+QP1515   Delhi      → Ahmedabad  22-02-2025   Seats: 22 ₹4036.00  Vistara    12:37-02:26
+6E1516   Jaipur     → Goa        04-11-2025   Seats: 33 ₹4559.00  Akasa Air  13:47-23:25
+AI1517   Jaipur     → Pune       15-12-2025   Seats: 49 ₹6854.00  Air India  17:13-18:19
+UK1518   Ahmedabad  → Chennai    22-02-2025   Seats: 77 ₹4469.00  GoFirst    00:09-22:37
+AI1519   Hyderabad  → Mumbai     12-09-2025   Seats: 79 ₹4464.00  GoFirst    12:11-16:00
+SG1520   Goa        → Chennai    17-05-2025   Seats: 32 ₹5079.00  Air India  18:41-16:42
+6E1521   Bangalore  → Mumbai     04-03-2025   Seats: 45 ₹7573.00  GoFirst    03:18-20:08
+QP1522   Kolkata    → Hyderabad  24-03-2025   Seats: 21 ₹7447.00  Akasa Air  04:29-06:21
+QP1523   Jaipur     → Hyderabad  14-10-2025   Seats: 44 ₹3771.00  GoFirst    16:48-23:48
+AI1524   Bangalore  → Mumbai     03-05-2025   Seats: 58 ₹3796.00  Akasa Air  04:29-13:07
+UK1525   Jaipur     → Chennai    28-05-2025   Seats: 34 ₹6232.00  Vistara    11:31-20:29
+AI1526   Goa        → Mumbai     22-07-2025   Seats: 62 ₹3005.00  Vistara    10:52-21:54
+QP1527   Jaipur     → Ahmedabad  27-05-2025   Seats: 60 ₹5393.00  Air India  22:04-12:18
+6E1528   Goa        → Mumbai     21-03-2025   Seats: 29 ₹5577.00  SpiceJet   08:52-08:13
+SG1529   Jaipur     → Mumbai     16-08-2025   Seats: 57 ₹6449.00  Air India  14:20-18:48
+SG1530   Goa        → Jaipur     24-04-2025   Seats: 39 ₹7389.00  Akasa Air  09:26-23:54
+6E1531   Ahmedabad  → Chennai    20-09-2025   Seats: 52 ₹7766.00  Air India  04:33-10:25
+6E1532   Pune       → Jaipur     07-01-2025   Seats: 20 ₹4408.00  GoFirst    23:01-18:59
+UK1533   Pune       → Chennai    05-02-2025   Seats: 38 ₹4224.00  Air India  01:52-12:13
+SG1534   Bangalore  → Kolkata    14-04-2025   Seats: 63 ₹7170.00  Akasa Air  07:58-09:18
+G81535   Mumbai     → Delhi      28-10-2025   Seats: 41 ₹3156.00  Air India  05:33-14:24
+G81536   Mumbai     → Bangalore  04-07-2025   Seats: 75 ₹5937.00  Air India  01:41-01:27
+6E1537   Bangalore  → Delhi      03-03-2025   Seats: 39 ₹4229.00  Air India  11:59-12:35
+G81538   Goa        → Delhi      22-12-2025   Seats: 44 ₹3583.00  Air India  19:47-21:18
+UK1539   Delhi      → Bangalore  07-07-2025   Seats: 22 ₹6677.00  IndiGo     21:18-21:49
+SG1540   Mumbai     → Delhi      10-09-2025   Seats: 48 ₹6020.00  SpiceJet   06:43-18:12
+AI1541   Mumbai     → Chennai    24-09-2025   Seats: 32 ₹6189.00  Akasa Air  22:21-23:23
+AI1542   Pune       → Kolkata    22-07-2025   Seats: 24 ₹6086.00  Air India  00:48-20:26
+6E1543   Delhi      → Hyderabad  18-08-2025   Seats: 76 ₹7698.00  Akasa Air  18:50-13:20
+G81544   Pune       → Kolkata    02-09-2025   Seats: 42 ₹6488.00  GoFirst    10:24-01:40
+UK1545   Hyderabad  → Bangalore  24-07-2025   Seats: 43 ₹4147.00  Vistara    02:37-00:14
+SG1546   Goa        → Bangalore  20-03-2025   Seats: 46 ₹4062.00  SpiceJet   11:44-18:31
+6E1547   Chennai    → Kolkata    19-05-2025   Seats: 34 ₹7309.00  Air India  20:11-09:23
+SG1548   Kolkata    → Mumbai     08-08-2025   Seats: 47 ₹5945.00  Vistara    22:05-00:04
+6E1549   Jaipur     → Ahmedabad  13-03-2025   Seats: 26 ₹5901.00  IndiGo     23:56-07:39
+G81550   Jaipur     → Pune       28-01-2025   Seats: 34 ₹7958.00  SpiceJet   01:30-06:19
+6E1551   Mumbai     → Delhi      20-03-2025   Seats: 34 ₹6319.00  Vistara    23:52-10:25
+6E1552   Mumbai     → Bangalore  10-11-2025   Seats: 68 ₹7138.00  Vistara    04:35-08:27
+AI1553   Pune       → Chennai    13-06-2025   Seats: 60 ₹7130.00  Air India  23:12-12:07
+UK1554   Mumbai     → Hyderabad  11-03-2025   Seats: 63 ₹6661.00  IndiGo     15:09-22:32
+UK1555   Mumbai     → Kolkata    14-03-2025   Seats: 79 ₹5390.00  Vistara    06:53-02:24
+QP1556   Hyderabad  → Pune       08-05-2025   Seats: 76 ₹3912.00  IndiGo     06:05-17:16
+SG1557   Kolkata    → Delhi      26-11-2025   Seats: 57 ₹5238.00  GoFirst    05:47-23:51
+6E1558   Goa        → Jaipur     11-11-2025   Seats: 53 ₹3167.00  Air India  22:36-11:07
+SG1559   Bangalore  → Hyderabad  06-03-2025   Seats: 65 ₹6167.00  Vistara    14:20-22:27
+QP1560   Delhi      → Ahmedabad  25-07-2025   Seats: 71 ₹5048.00  Akasa Air  16:54-09:31
+6E1561   Jaipur     → Pune       10-06-2025   Seats: 28 ₹6479.00  GoFirst    06:43-15:43
+UK1562   Hyderabad  → Kolkata    17-09-2025   Seats: 44 ₹6802.00  Akasa Air  19:31-11:30
+QP1563   Pune       → Bangalore  26-01-2025   Seats: 31 ₹4775.00  IndiGo     10:07-15:03
+6E1564   Kolkata    → Bangalore  26-07-2025   Seats: 68 ₹6199.00  Akasa Air  05:34-02:56
+AI1565   Ahmedabad  → Mumbai     20-05-2025   Seats: 54 ₹3833.00  IndiGo     19:46-04:38
+G81566   Ahmedabad  → Mumbai     07-08-2025   Seats: 22 ₹5548.00  IndiGo     10:42-23:26
+6E1567   Hyderabad  → Ahmedabad  28-05-2025   Seats: 77 ₹7204.00  Vistara    04:22-13:02
+G81568   Delhi      → Mumbai     24-06-2025   Seats: 43 ₹7117.00  Akasa Air  10:00-09:26
+6E1569   Goa        → Mumbai     01-09-2025   Seats: 77 ₹4876.00  Akasa Air  18:03-04:03
+QP1570   Hyderabad  → Mumbai     25-05-2025   Seats: 56 ₹5962.00  SpiceJet   21:04-22:21
+AI1571   Bangalore  → Hyderabad  01-11-2025   Seats: 71 ₹5564.00  IndiGo     19:14-08:43
+SG1572   Ahmedabad  → Bangalore  06-05-2025   Seats: 57 ₹4224.00  Air India  12:51-08:19
+G81573   Chennai    → Mumbai     16-11-2025   Seats: 60 ₹5112.00  Air India  10:24-18:41
+6E1574   Hyderabad  → Pune       21-10-2025   Seats: 69 ₹5273.00  IndiGo     00:55-08:25
+6E1575   Bangalore  → Mumbai     23-04-2025   Seats: 63 ₹3482.00  Vistara    21:10-14:51
+QP1576   Kolkata    → Delhi      24-12-2025   Seats: 69 ₹4519.00  Vistara    17:39-15:35
+QP1577   Hyderabad  → Mumbai     20-06-2025   Seats: 31 ₹7554.00  SpiceJet   00:31-23:30
+AI1578   Ahmedabad  → Chennai    06-11-2025   Seats: 32 ₹4640.00  Akasa Air  10:38-02:04
+UK1579   Delhi      → Jaipur     20-08-2025   Seats: 44 ₹4452.00  GoFirst    00:13-17:09
+QP1580   Kolkata    → Jaipur     09-06-2025   Seats: 31 ₹4243.00  Akasa Air  03:13-21:52
+UK1581   Kolkata    → Bangalore  22-07-2025   Seats: 38 ₹6589.00  Air India  21:04-05:15
+6E1582   Kolkata    → Mumbai     01-12-2025   Seats: 59 ₹7700.00  SpiceJet   19:54-02:57
+6E1583   Chennai    → Ahmedabad  22-07-2025   Seats: 64 ₹7859.00  GoFirst    02:07-11:25
+AI1584   Chennai    → Mumbai     08-04-2025   Seats: 25 ₹3237.00  IndiGo     21:28-11:05
+G81585   Ahmedabad  → Goa        28-07-2025   Seats: 26 ₹5279.00  IndiGo     01:43-22:11
+G81586   Kolkata    → Mumbai     04-08-2025   Seats: 77 ₹7676.00  Akasa Air  15:48-11:23
+QP1587   Chennai    → Pune       22-04-2025   Seats: 29 ₹7973.00  Akasa Air  16:38-20:39
+AI1588   Kolkata    → Pune       20-11-2025   Seats: 38 ₹3446.00  Vistara    15:30-08:16
+G81589   Delhi      → Mumbai     17-06-2025   Seats: 56 ₹4975.00  IndiGo     16:17-07:54
+6E1590   Hyderabad  → Delhi      23-01-2025   Seats: 36 ₹5618.00  Akasa Air  17:07-07:30
+UK1591   Delhi      → Jaipur     23-01-2025   Seats: 57 ₹6003.00  IndiGo     18:36-01:19
+AI1592   Goa        → Ahmedabad  24-01-2025   Seats: 39 ₹6970.00  Air India  15:17-02:09
+QP1593   Hyderabad  → Bangalore  03-09-2025   Seats: 78 ₹3401.00  Akasa Air  09:57-19:44
+UK1594   Jaipur     → Bangalore  28-11-2025   Seats: 24 ₹6521.00  SpiceJet   23:11-00:40
+G81595   Chennai    → Kolkata    05-03-2025   Seats: 39 ₹3572.00  GoFirst    07:51-18:52
+QP1596   Kolkata    → Hyderabad  01-09-2025   Seats: 22 ₹5745.00  IndiGo     20:35-22:27
+QP1597   Chennai    → Bangalore  28-12-2025   Seats: 41 ₹4851.00  GoFirst    22:45-14:02
+G81598   Jaipur     → Chennai    27-02-2025   Seats: 39 ₹5833.00  IndiGo     11:39-13:07
+UK1599   Ahmedabad  → Delhi      06-05-2025   Seats: 61 ₹4028.00  Vistara    02:38-21:33
+QP1600   Chennai    → Hyderabad  07-04-2025   Seats: 67 ₹5166.00  Vistara    01:49-12:02
+QP1601   Bangalore  → Kolkata    04-08-2025   Seats: 55 ₹7476.00  Akasa Air  13:46-05:02
+G81602   Mumbai     → Ahmedabad  07-01-2025   Seats: 79 ₹6896.00  Akasa Air  23:14-10:40
+SG1603   Chennai    → Goa        07-01-2025   Seats: 74 ₹7870.00  Vistara    03:15-14:43
+SG1604   Ahmedabad  → Hyderabad  15-05-2025   Seats: 23 ₹6489.00  Air India  21:00-01:43
+AI1605   Ahmedabad  → Mumbai     28-01-2025   Seats: 49 ₹5761.00  Vistara    22:33-13:15
+SG1606   Kolkata    → Delhi      05-02-2025   Seats: 68 ₹4289.00  IndiGo     20:45-07:59
+G81607   Goa        → Mumbai     08-06-2025   Seats: 22 ₹7042.00  SpiceJet   00:16-06:31
+AI1608   Pune       → Kolkata    20-01-2025   Seats: 69 ₹6092.00  SpiceJet   11:18-15:21
+QP1609   Bangalore  → Kolkata    28-01-2025   Seats: 76 ₹6409.00  Akasa Air  03:40-09:30
+UK1610   Jaipur     → Kolkata    22-09-2025   Seats: 78 ₹3810.00  IndiGo     11:31-16:58
+UK1611   Bangalore  → Kolkata    10-01-2025   Seats: 63 ₹5406.00  GoFirst    11:02-15:54
+QP1612   Pune       → Chennai    10-05-2025   Seats: 37 ₹6663.00  GoFirst    06:02-13:55
+G81613   Chennai    → Jaipur     08-04-2025   Seats: 32 ₹5458.00  SpiceJet   14:25-08:53
+SG1614   Kolkata    → Chennai    20-11-2025   Seats: 21 ₹5804.00  Vistara    01:33-19:27
+6E1615   Jaipur     → Ahmedabad  01-10-2025   Seats: 44 ₹3842.00  Air India  02:37-15:23
+QP1616   Hyderabad  → Chennai    12-07-2025   Seats: 41 ₹5844.00  SpiceJet   17:23-06:20
+UK1617   Hyderabad  → Bangalore  27-05-2025   Seats: 72 ₹5486.00  Akasa Air  03:18-03:46
+SG1618   Pune       → Ahmedabad  11-05-2025   Seats: 29 ₹4283.00  Air India  06:59-06:18
+G81619   Jaipur     → Pune       24-01-2025   Seats: 33 ₹3288.00  Air India  20:56-12:11
+AI1620   Mumbai     → Chennai    10-01-2025   Seats: 57 ₹5690.00  SpiceJet   09:40-12:25
+6E1621   Hyderabad  → Ahmedabad  04-12-2025   Seats: 26 ₹7317.00  Akasa Air  15:34-13:09
+G81622   Delhi      → Ahmedabad  26-11-2025   Seats: 73 ₹7889.00  Vistara    14:01-03:54
+SG1623   Mumbai     → Hyderabad  09-05-2025   Seats: 77 ₹7769.00  GoFirst    17:05-16:04
+AI1624   Kolkata    → Pune       19-11-2025   Seats: 52 ₹3434.00  Vistara    11:01-00:14
+6E1625   Chennai    → Pune       26-03-2025   Seats: 55 ₹7750.00  SpiceJet   00:41-22:53
+6E1626   Bangalore  → Jaipur     13-09-2025   Seats: 42 ₹6748.00  Air India  07:03-11:59
+UK1627   Bangalore  → Delhi      01-10-2025   Seats: 35 ₹6556.00  SpiceJet   05:01-21:46
+UK1628   Delhi      → Hyderabad  11-09-2025   Seats: 23 ₹7947.00  Akasa Air  21:49-12:17
+QP1629   Jaipur     → Hyderabad  14-03-2025   Seats: 48 ₹7281.00  SpiceJet   19:38-00:58
+QP1630   Ahmedabad  → Delhi      05-11-2025   Seats: 58 ₹4403.00  Akasa Air  07:23-15:21
+UK1631   Delhi      → Hyderabad  15-11-2025   Seats: 60 ₹5465.00  Vistara    22:23-11:00
+6E1632   Ahmedabad  → Chennai    22-06-2025   Seats: 68 ₹5645.00  SpiceJet   20:40-01:46
+QP1633   Goa        → Ahmedabad  02-11-2025   Seats: 74 ₹5973.00  IndiGo     06:52-04:19
+QP1634   Jaipur     → Kolkata    18-03-2025   Seats: 63 ₹4862.00  Akasa Air  11:54-01:51
+UK1635   Ahmedabad  → Chennai    27-12-2025   Seats: 62 ₹6078.00  SpiceJet   02:10-12:59
+UK1636   Goa        → Mumbai     25-06-2025   Seats: 64 ₹7054.00  GoFirst    14:57-00:34
+UK1637   Delhi      → Goa        19-03-2025   Seats: 49 ₹4858.00  Akasa Air  14:52-21:23
+QP1638   Kolkata    → Hyderabad  03-02-2025   Seats: 57 ₹7861.00  Akasa Air  17:11-18:01
+G81639   Mumbai     → Hyderabad  02-04-2025   Seats: 78 ₹6180.00  Vistara    06:57-19:48
+6E1640   Bangalore  → Kolkata    28-08-2025   Seats: 42 ₹5391.00  GoFirst    04:32-10:48
+G81641   Delhi      → Kolkata    13-10-2025   Seats: 75 ₹7840.00  Akasa Air  20:47-23:28
+AI1642   Delhi      → Bangalore  06-10-2025   Seats: 63 ₹7331.00  SpiceJet   21:00-01:30
+6E1643   Ahmedabad  → Bangalore  11-11-2025   Seats: 50 ₹4131.00  Air India  06:19-14:33
+SG1644   Hyderabad  → Chennai    19-07-2025   Seats: 62 ₹5972.00  Vistara    08:41-00:42
+QP1645   Chennai    → Hyderabad  02-07-2025   Seats: 67 ₹7311.00  SpiceJet   04:49-18:45
+G81646   Pune       → Bangalore  08-03-2025   Seats: 63 ₹4400.00  SpiceJet   21:01-01:24
+6E1647   Bangalore  → Pune       16-04-2025   Seats: 48 ₹5377.00  SpiceJet   22:56-20:02
+G81648   Kolkata    → Delhi      19-02-2025   Seats: 75 ₹3080.00  SpiceJet   01:42-09:19
+G81649   Goa        → Jaipur     09-04-2025   Seats: 71 ₹3013.00  Vistara    04:18-06:38
+G81650   Delhi      → Goa        11-02-2025   Seats: 42 ₹5286.00  Akasa Air  01:58-10:33
+QP1651   Kolkata    → Delhi      14-05-2025   Seats: 64 ₹4436.00  GoFirst    01:01-06:29
+QP1652   Ahmedabad  → Goa        04-06-2025   Seats: 51 ₹6599.00  SpiceJet   05:07-19:14
+SG1653   Goa        → Hyderabad  22-09-2025   Seats: 38 ₹7836.00  Vistara    19:26-16:45
+AI1654   Hyderabad  → Chennai    26-11-2025   Seats: 34 ₹3007.00  Air India  01:04-08:25
+6E1655   Delhi      → Jaipur     18-03-2025   Seats: 63 ₹4316.00  Air India  07:38-23:25
+SG1656   Pune       → Mumbai     10-01-2025   Seats: 56 ₹5473.00  Vistara    06:31-00:59
+6E1657   Hyderabad  → Goa        15-01-2025   Seats: 39 ₹7486.00  IndiGo     00:18-04:43
+UK1658   Hyderabad  → Pune       21-11-2025   Seats: 32 ₹7029.00  IndiGo     20:01-16:58
+6E1659   Goa        → Pune       23-09-2025   Seats: 28 ₹6124.00  IndiGo     00:03-19:58
+UK1660   Kolkata    → Goa        02-10-2025   Seats: 65 ₹3183.00  GoFirst    02:30-03:00
+6E1661   Jaipur     → Kolkata    17-01-2025   Seats: 33 ₹3660.00  GoFirst    20:07-20:13
+SG1662   Kolkata    → Mumbai     28-05-2025   Seats: 46 ₹7447.00  SpiceJet   02:23-04:15
+QP1663   Pune       → Mumbai     24-12-2025   Seats: 30 ₹7877.00  Air India  11:26-22:34
+UK1664   Delhi      → Goa        22-12-2025   Seats: 71 ₹7420.00  Air India  09:54-01:07
+SG1665   Delhi      → Goa        18-11-2025   Seats: 73 ₹5576.00  GoFirst    13:30-20:04
+SG1666   Bangalore  → Delhi      13-06-2025   Seats: 32 ₹7273.00  IndiGo     03:11-01:23
+AI1667   Mumbai     → Jaipur     20-08-2025   Seats: 41 ₹6760.00  Air India  14:44-11:15
+UK1668   Pune       → Goa        17-09-2025   Seats: 69 ₹5673.00  Akasa Air  09:29-05:04
+SG1669   Jaipur     → Mumbai     04-07-2025   Seats: 58 ₹7195.00  IndiGo     19:21-08:08
+G81670   Mumbai     → Chennai    28-11-2025   Seats: 57 ₹5363.00  Vistara    06:06-01:25
+QP1671   Chennai    → Kolkata    24-05-2025   Seats: 33 ₹3159.00  IndiGo     03:10-13:06
+G81672   Pune       → Goa        05-04-2025   Seats: 63 ₹7743.00  Air India  20:49-10:22
+QP1673   Chennai    → Pune       04-12-2025   Seats: 79 ₹5182.00  Akasa Air  22:50-19:44
+SG1674   Ahmedabad  → Goa        22-10-2025   Seats: 42 ₹7848.00  SpiceJet   18:02-15:43
+G81675   Hyderabad  → Bangalore  23-10-2025   Seats: 73 ₹6556.00  Akasa Air  08:40-15:57
+G81676   Ahmedabad  → Delhi      07-06-2025   Seats: 47 ₹4408.00  IndiGo     08:34-11:15
+SG1677   Kolkata    → Goa        03-11-2025   Seats: 31 ₹7844.00  Vistara    21:46-17:06
+UK1678   Mumbai     → Pune       25-08-2025   Seats: 34 ₹4871.00  Vistara    07:52-01:17
+UK1679   Delhi      → Goa        08-11-2025   Seats: 24 ₹4927.00  IndiGo     05:53-07:36
+QP1680   Bangalore  → Goa        11-03-2025   Seats: 37 ₹7765.00  IndiGo     04:06-05:38
+AI1681   Chennai    → Goa        03-01-2025   Seats: 35 ₹5678.00  GoFirst    08:34-13:41
+AI1682   Mumbai     → Delhi      08-03-2025   Seats: 43 ₹7980.00  Akasa Air  13:02-00:09
+6E1683   Jaipur     → Goa        07-05-2025   Seats: 75 ₹7423.00  Vistara    11:22-07:50
+G81684   Ahmedabad  → Chennai    02-08-2025   Seats: 21 ₹6882.00  Vistara    15:39-11:26
+UK1685   Jaipur     → Ahmedabad  12-05-2025   Seats: 21 ₹5638.00  IndiGo     05:22-09:25
+6E1686   Delhi      → Ahmedabad  04-09-2025   Seats: 72 ₹3368.00  IndiGo     18:05-10:10
+AI1687   Hyderabad  → Jaipur     05-08-2025   Seats: 37 ₹7362.00  IndiGo     00:01-01:07
+UK1688   Pune       → Chennai    12-12-2025   Seats: 31 ₹6848.00  Air India  10:24-02:47
+QP1689   Chennai    → Delhi      06-02-2025   Seats: 22 ₹5437.00  SpiceJet   03:49-03:42
+SG1690   Chennai    → Mumbai     25-03-2025   Seats: 41 ₹5988.00  Air India  07:43-02:12
+UK1691   Jaipur     → Bangalore  03-07-2025   Seats: 65 ₹3264.00  Akasa Air  10:42-17:31
+G81692   Chennai    → Pune       02-01-2025   Seats: 43 ₹6475.00  IndiGo     16:17-06:14
+QP1693   Mumbai     → Pune       04-08-2025   Seats: 64 ₹7047.00  Vistara    00:54-17:56
+UK1694   Kolkata    → Goa        28-05-2025   Seats: 61 ₹5632.00  Akasa Air  06:27-15:05
+6E1695   Delhi      → Bangalore  27-04-2025   Seats: 39 ₹3543.00  SpiceJet   22:53-10:09
+SG1696   Bangalore  → Chennai    10-02-2025   Seats: 27 ₹3357.00  Air India  14:18-01:36
+UK1697   Mumbai     → Pune       26-09-2025   Seats: 32 ₹6448.00  Air India  11:24-23:09
+SG1698   Pune       → Delhi      20-03-2025   Seats: 26 ₹4698.00  IndiGo     12:40-17:43
+UK1699   Delhi      → Kolkata    20-11-2025   Seats: 70 ₹7109.00  IndiGo     01:19-14:11
+QP1700   Chennai    → Bangalore  23-01-2025   Seats: 61 ₹4102.00  SpiceJet   14:28-21:27
+6E1701   Jaipur     → Chennai    19-07-2025   Seats: 57 ₹4677.00  Vistara    03:13-18:22
+G81702   Bangalore  → Hyderabad  03-04-2025   Seats: 67 ₹6342.00  Akasa Air  14:20-06:28
+QP1703   Kolkata    → Jaipur     08-08-2025   Seats: 48 ₹7620.00  IndiGo     11:00-18:01
+SG1704   Kolkata    → Pune       07-04-2025   Seats: 66 ₹6916.00  Air India  22:18-20:51
+SG1705   Jaipur     → Goa        22-08-2025   Seats: 79 ₹6259.00  SpiceJet   17:25-01:18
+QP1706   Kolkata    → Mumbai     26-10-2025   Seats: 75 ₹7524.00  IndiGo     16:56-09:30
+QP1707   Mumbai     → Chennai    17-06-2025   Seats: 38 ₹3001.00  GoFirst    08:22-01:57
+SG1708   Kolkata    → Hyderabad  06-11-2025   Seats: 68 ₹6101.00  SpiceJet   00:31-17:55
+QP1709   Kolkata    → Mumbai     09-06-2025   Seats: 40 ₹7978.00  GoFirst    08:46-14:18
+QP1710   Hyderabad  → Chennai    18-05-2025   Seats: 73 ₹6725.00  SpiceJet   14:30-11:14
+G81711   Goa        → Kolkata    05-08-2025   Seats: 77 ₹7675.00  Vistara    07:43-18:46
+QP1712   Delhi      → Hyderabad  28-04-2025   Seats: 60 ₹7919.00  Vistara    10:02-15:25
+6E1713   Mumbai     → Ahmedabad  22-11-2025   Seats: 57 ₹6755.00  IndiGo     08:33-04:09
+6E1714   Pune       → Goa        16-09-2025   Seats: 43 ₹5631.00  GoFirst    06:31-23:02
+6E1715   Jaipur     → Chennai    18-09-2025   Seats: 22 ₹4842.00  SpiceJet   13:51-15:59
+QP1716   Hyderabad  → Kolkata    27-08-2025   Seats: 70 ₹4899.00  GoFirst    16:35-07:22
+AI1717   Kolkata    → Hyderabad  26-04-2025   Seats: 39 ₹6028.00  Air India  20:15-18:22
+6E1718   Delhi      → Kolkata    25-12-2025   Seats: 43 ₹5419.00  SpiceJet   07:32-05:35
+6E1719   Goa        → Mumbai     01-09-2025   Seats: 52 ₹7101.00  GoFirst    22:57-03:09
+G81720   Hyderabad  → Delhi      16-12-2025   Seats: 58 ₹7336.00  IndiGo     02:42-02:25
+UK1721   Mumbai     → Jaipur     03-07-2025   Seats: 40 ₹5068.00  Vistara    12:12-11:53
+SG1722   Hyderabad  → Goa        28-07-2025   Seats: 71 ₹7303.00  GoFirst    04:07-07:23
+AI1723   Bangalore  → Kolkata    08-11-2025   Seats: 72 ₹5515.00  GoFirst    18:22-22:06
+6E1724   Bangalore  → Jaipur     09-08-2025   Seats: 39 ₹5157.00  Akasa Air  19:21-02:49
+SG1725   Hyderabad  → Pune       14-12-2025   Seats: 21 ₹6444.00  Air India  04:42-16:33
+QP1726   Ahmedabad  → Delhi      17-05-2025   Seats: 20 ₹5755.00  Air India  21:51-07:14
+6E1727   Chennai    → Hyderabad  11-07-2025   Seats: 31 ₹4924.00  SpiceJet   04:40-02:46
+UK1728   Chennai    → Jaipur     24-10-2025   Seats: 76 ₹4491.00  SpiceJet   02:21-00:42
+UK1729   Goa        → Ahmedabad  21-07-2025   Seats: 33 ₹5091.00  Akasa Air  18:54-19:22
+G81730   Ahmedabad  → Hyderabad  22-09-2025   Seats: 67 ₹3176.00  Akasa Air  05:55-06:48
+6E1731   Jaipur     → Chennai    13-12-2025   Seats: 42 ₹3641.00  Akasa Air  19:50-00:01
+UK1732   Hyderabad  → Mumbai     25-03-2025   Seats: 62 ₹7816.00  Air India  19:44-06:56
+AI1733   Kolkata    → Mumbai     17-03-2025   Seats: 44 ₹3744.00  GoFirst    20:38-05:39
+6E1734   Mumbai     → Bangalore  09-04-2025   Seats: 41 ₹7843.00  Vistara    19:14-05:24
+6E1735   Kolkata    → Hyderabad  11-07-2025   Seats: 24 ₹5527.00  Akasa Air  04:14-18:13
+QP1736   Pune       → Delhi      15-09-2025   Seats: 43 ₹5348.00  Vistara    06:55-21:17
+QP1737   Pune       → Ahmedabad  28-12-2025   Seats: 64 ₹4195.00  SpiceJet   14:22-08:16
+SG1738   Chennai    → Goa        15-12-2025   Seats: 22 ₹6173.00  SpiceJet   05:52-23:58
+6E1739   Jaipur     → Kolkata    06-05-2025   Seats: 70 ₹7279.00  Akasa Air  13:17-02:04
+QP1740   Bangalore  → Hyderabad  27-08-2025   Seats: 64 ₹7694.00  Vistara    06:17-07:34
+AI1741   Bangalore  → Goa        16-04-2025   Seats: 55 ₹6764.00  Vistara    06:50-05:17
+6E1742   Delhi      → Jaipur     02-12-2025   Seats: 65 ₹6318.00  SpiceJet   23:29-20:57
+6E1743   Chennai    → Hyderabad  21-08-2025   Seats: 57 ₹6391.00  Vistara    11:32-17:15
+SG1744   Mumbai     → Chennai    10-12-2025   Seats: 63 ₹6142.00  IndiGo     02:33-13:38
+6E1745   Pune       → Jaipur     25-09-2025   Seats: 69 ₹7385.00  GoFirst    19:50-06:28
+SG1746   Pune       → Hyderabad  02-06-2025   Seats: 52 ₹5804.00  Air India  16:41-22:00
+6E1747   Delhi      → Jaipur     20-02-2025   Seats: 31 ₹3385.00  Vistara    11:58-08:27
+SG1748   Jaipur     → Chennai    06-01-2025   Seats: 40 ₹7572.00  SpiceJet   23:39-18:00
+SG1749   Pune       → Bangalore  28-04-2025   Seats: 22 ₹3789.00  SpiceJet   16:12-01:57
+QP1750   Hyderabad  → Pune       23-08-2025   Seats: 63 ₹3966.00  GoFirst    21:07-16:57
+UK1751   Goa        → Hyderabad  06-07-2025   Seats: 50 ₹4246.00  Air India  06:45-10:20
+UK1752   Jaipur     → Hyderabad  23-10-2025   Seats: 51 ₹7416.00  Air India  13:04-11:15
+QP1753   Ahmedabad  → Chennai    03-03-2025   Seats: 43 ₹3293.00  Vistara    00:04-16:04
+SG1754   Jaipur     → Chennai    26-06-2025   Seats: 50 ₹3693.00  Air India  07:23-10:55
+AI1755   Bangalore  → Kolkata    17-09-2025   Seats: 42 ₹5020.00  Akasa Air  21:34-16:28
+G81756   Goa        → Jaipur     26-02-2025   Seats: 75 ₹4060.00  IndiGo     02:51-06:23
+6E1757   Jaipur     → Hyderabad  01-12-2025   Seats: 71 ₹6172.00  Akasa Air  01:08-17:39
+UK1758   Goa        → Hyderabad  02-03-2025   Seats: 29 ₹7082.00  Air India  22:52-04:07
+SG1759   Jaipur     → Mumbai     08-09-2025   Seats: 71 ₹4209.00  Akasa Air  08:43-20:32
+QP1760   Mumbai     → Goa        01-07-2025   Seats: 68 ₹4927.00  IndiGo     08:43-17:33
+UK1761   Chennai    → Jaipur     28-11-2025   Seats: 73 ₹6748.00  Vistara    14:58-20:33
+G81762   Jaipur     → Bangalore  17-08-2025   Seats: 28 ₹5174.00  Akasa Air  15:48-20:51
+6E1763   Delhi      → Kolkata    28-07-2025   Seats: 51 ₹3559.00  SpiceJet   13:11-19:01
+6E1764   Jaipur     → Delhi      06-11-2025   Seats: 78 ₹7207.00  IndiGo     03:05-00:26
+SG1765   Chennai    → Bangalore  25-05-2025   Seats: 77 ₹5518.00  Akasa Air  19:27-18:12
+6E1766   Goa        → Chennai    04-10-2025   Seats: 66 ₹7986.00  Vistara    06:12-23:54
+UK1767   Goa        → Jaipur     26-07-2025   Seats: 39 ₹3094.00  Vistara    00:57-08:16
+QP1768   Ahmedabad  → Delhi      04-07-2025   Seats: 73 ₹3610.00  SpiceJet   06:05-18:00
+SG1769   Ahmedabad  → Mumbai     17-07-2025   Seats: 27 ₹6527.00  Akasa Air  01:50-16:04
+SG1770   Hyderabad  → Pune       20-04-2025   Seats: 35 ₹4326.00  GoFirst    05:45-18:10
+AI1771   Bangalore  → Hyderabad  07-12-2025   Seats: 43 ₹3639.00  Air India  22:06-05:00
+QP1772   Pune       → Ahmedabad  13-11-2025   Seats: 42 ₹4464.00  IndiGo     17:02-23:36
+G81773   Pune       → Ahmedabad  22-03-2025   Seats: 73 ₹5013.00  Air India  14:39-04:45
+AI1774   Ahmedabad  → Goa        18-04-2025   Seats: 36 ₹6049.00  GoFirst    21:33-09:24
+UK1775   Jaipur     → Kolkata    24-09-2025   Seats: 47 ₹5175.00  Vistara    01:26-02:04
+G81776   Chennai    → Hyderabad  07-08-2025   Seats: 59 ₹4651.00  Air India  22:28-18:42
+UK1777   Chennai    → Goa        12-06-2025   Seats: 21 ₹3128.00  Air India  06:13-17:48
+AI1778   Kolkata    → Goa        19-10-2025   Seats: 25 ₹6584.00  SpiceJet   02:07-16:31
+UK1779   Jaipur     → Mumbai     15-08-2025   Seats: 68 ₹5187.00  IndiGo     19:50-01:47
+QP1780   Bangalore  → Jaipur     06-06-2025   Seats: 39 ₹3477.00  IndiGo     15:40-02:03
+QP1781   Goa        → Pune       15-12-2025   Seats: 28 ₹7360.00  Akasa Air  01:20-00:43
+SG1782   Jaipur     → Chennai    23-02-2025   Seats: 20 ₹6578.00  SpiceJet   08:38-17:23
+UK1783   Ahmedabad  → Chennai    03-11-2025   Seats: 51 ₹5115.00  IndiGo     09:03-18:21
+QP1784   Hyderabad  → Jaipur     27-11-2025   Seats: 72 ₹4510.00  GoFirst    09:28-16:19
+UK1785   Chennai    → Ahmedabad  25-12-2025   Seats: 53 ₹4458.00  Akasa Air  02:26-11:19
+UK1786   Delhi      → Bangalore  05-06-2025   Seats: 54 ₹6318.00  Vistara    06:30-05:40
+SG1787   Goa        → Chennai    19-10-2025   Seats: 62 ₹7144.00  Akasa Air  19:01-14:18
+G81788   Hyderabad  → Jaipur     11-10-2025   Seats: 67 ₹3132.00  Air India  22:37-12:25
+UK1789   Bangalore  → Goa        27-11-2025   Seats: 46 ₹5746.00  IndiGo     03:03-08:00
+QP1790   Hyderabad  → Kolkata    14-05-2025   Seats: 49 ₹7151.00  GoFirst    06:44-06:35
+AI1791   Delhi      → Ahmedabad  25-10-2025   Seats: 42 ₹4917.00  Vistara    13:52-19:04
+AI1792   Mumbai     → Pune       18-09-2025   Seats: 37 ₹5122.00  IndiGo     14:56-11:13
+QP1793   Bangalore  → Hyderabad  13-05-2025   Seats: 20 ₹3287.00  SpiceJet   10:34-07:24
+UK1794   Goa        → Delhi      06-10-2025   Seats: 46 ₹4289.00  Akasa Air  05:23-04:18
+6E1795   Chennai    → Pune       07-05-2025   Seats: 28 ₹3122.00  Air India  17:15-23:56
+6E1796   Goa        → Ahmedabad  21-06-2025   Seats: 58 ₹6491.00  Akasa Air  17:21-03:47
+G81797   Ahmedabad  → Delhi      27-07-2025   Seats: 73 ₹6784.00  Akasa Air  18:52-20:30
+SG1798   Bangalore  → Chennai    02-04-2025   Seats: 35 ₹5880.00  GoFirst    03:58-14:38
+6E1799   Hyderabad  → Goa        04-10-2025   Seats: 77 ₹5344.00  Vistara    14:22-15:22
+UK1800   Ahmedabad  → Pune       13-10-2025   Seats: 73 ₹6739.00  GoFirst    00:10-02:05
+QP1801   Hyderabad  → Delhi      17-08-2025   Seats: 55 ₹3120.00  IndiGo     19:32-13:53
+G81802   Mumbai     → Goa        25-05-2025   Seats: 66 ₹3976.00  GoFirst    11:34-01:47
+G81803   Goa        → Kolkata    23-09-2025   Seats: 48 ₹4059.00  Vistara    06:06-08:21
+SG1804   Mumbai     → Kolkata    17-11-2025   Seats: 38 ₹7037.00  Air India  07:22-19:32
+SG1805   Bangalore  → Pune       13-06-2025   Seats: 43 ₹3340.00  Air India  18:25-02:52
+UK1806   Mumbai     → Delhi      14-03-2025   Seats: 65 ₹7811.00  SpiceJet   20:40-11:34
+G81807   Delhi      → Kolkata    17-08-2025   Seats: 58 ₹5707.00  GoFirst    18:14-20:59
+G81808   Chennai    → Bangalore  17-06-2025   Seats: 27 ₹7328.00  IndiGo     09:46-07:35
+QP1809   Pune       → Bangalore  05-01-2025   Seats: 40 ₹4857.00  Akasa Air  07:44-12:48
+G81810   Goa        → Delhi      02-05-2025   Seats: 56 ₹3374.00  Vistara    10:18-17:01
+QP1811   Hyderabad  → Kolkata    11-04-2025   Seats: 58 ₹6404.00  GoFirst    16:06-21:04
+6E1812   Goa        → Hyderabad  27-12-2025   Seats: 24 ₹3573.00  IndiGo     10:47-10:35
+6E1813   Kolkata    → Delhi      25-08-2025   Seats: 35 ₹4226.00  GoFirst    07:18-09:58
+QP1814   Jaipur     → Kolkata    22-09-2025   Seats: 74 ₹5493.00  Vistara    05:05-00:51
+AI1815   Hyderabad  → Mumbai     04-07-2025   Seats: 53 ₹6898.00  Vistara    19:16-04:59
+UK1816   Goa        → Delhi      03-02-2025   Seats: 48 ₹7286.00  Air India  11:14-18:28
+AI1817   Hyderabad  → Chennai    01-01-2025   Seats: 41 ₹7520.00  IndiGo     16:01-23:46
+6E1818   Pune       → Jaipur     14-10-2025   Seats: 26 ₹3405.00  IndiGo     21:44-13:13
+G81819   Delhi      → Hyderabad  09-11-2025   Seats: 31 ₹4378.00  Air India  12:49-15:53
+6E1820   Ahmedabad  → Chennai    11-02-2025   Seats: 36 ₹7919.00  Vistara    21:03-13:42
+G81821   Jaipur     → Goa        05-06-2025   Seats: 40 ₹3085.00  SpiceJet   21:05-19:38
+UK1822   Kolkata    → Goa        18-03-2025   Seats: 71 ₹7068.00  Vistara    15:41-04:49
+6E1823   Mumbai     → Bangalore  08-04-2025   Seats: 26 ₹6091.00  Akasa Air  15:56-12:31
+6E1824   Delhi      → Pune       08-08-2025   Seats: 42 ₹6501.00  GoFirst    17:43-03:05
+6E1825   Mumbai     → Kolkata    13-02-2025   Seats: 27 ₹3405.00  IndiGo     08:17-04:42
+AI1826   Pune       → Chennai    28-10-2025   Seats: 74 ₹6805.00  Vistara    12:21-20:25
+G81827   Jaipur     → Mumbai     26-10-2025   Seats: 74 ₹6793.00  IndiGo     19:17-00:05
+G81828   Mumbai     → Kolkata    25-02-2025   Seats: 27 ₹7731.00  SpiceJet   09:20-07:01
+6E1829   Delhi      → Pune       25-09-2025   Seats: 78 ₹5467.00  Akasa Air  11:04-14:34
+AI1830   Hyderabad  → Pune       27-01-2025   Seats: 20 ₹6661.00  Air India  05:41-19:38
+6E1831   Jaipur     → Chennai    05-01-2025   Seats: 58 ₹3541.00  Vistara    04:08-11:27
+G81832   Goa        → Bangalore  02-11-2025   Seats: 57 ₹6301.00  Akasa Air  19:49-09:04
+SG1833   Jaipur     → Hyderabad  04-07-2025   Seats: 73 ₹3951.00  GoFirst    00:41-19:14
+6E1834   Jaipur     → Ahmedabad  05-02-2025   Seats: 41 ₹5070.00  IndiGo     05:11-09:22
+G81835   Goa        → Pune       24-10-2025   Seats: 63 ₹3537.00  IndiGo     19:07-03:43
+AI1836   Mumbai     → Pune       07-02-2025   Seats: 73 ₹6318.00  GoFirst    20:56-12:14
+QP1837   Bangalore  → Delhi      04-05-2025   Seats: 24 ₹3511.00  GoFirst    23:54-08:03
+G81838   Goa        → Mumbai     14-07-2025   Seats: 52 ₹7771.00  SpiceJet   08:43-16:32
+6E1839   Jaipur     → Pune       02-02-2025   Seats: 67 ₹7203.00  IndiGo     13:09-11:43
+UK1840   Jaipur     → Ahmedabad  11-06-2025   Seats: 74 ₹4116.00  Akasa Air  15:51-18:38
+AI1841   Goa        → Mumbai     16-04-2025   Seats: 43 ₹7138.00  Air India  05:42-09:13
+UK1842   Chennai    → Kolkata    27-02-2025   Seats: 77 ₹7012.00  Vistara    03:18-21:25
+SG1843   Pune       → Delhi      07-09-2025   Seats: 45 ₹6403.00  Air India  09:34-06:40
+QP1844   Kolkata    → Hyderabad  21-06-2025   Seats: 37 ₹6202.00  Akasa Air  04:05-14:25
+AI1845   Hyderabad  → Mumbai     08-01-2025   Seats: 24 ₹4617.00  IndiGo     22:07-03:13
+QP1846   Hyderabad  → Bangalore  13-08-2025   Seats: 45 ₹4245.00  Vistara    21:08-11:24
+UK1847   Hyderabad  → Jaipur     10-06-2025   Seats: 69 ₹7929.00  Air India  01:25-10:41
+SG1848   Kolkata    → Ahmedabad  08-02-2025   Seats: 51 ₹6117.00  Air India  08:50-18:37
+QP1849   Kolkata    → Jaipur     06-03-2025   Seats: 37 ₹6676.00  GoFirst    16:55-07:33
+G81850   Jaipur     → Delhi      17-12-2025   Seats: 32 ₹4043.00  Air India  16:20-12:20
+AI1851   Goa        → Delhi      19-04-2025   Seats: 68 ₹3908.00  Akasa Air  10:11-07:07
+G81852   Delhi      → Mumbai     08-07-2025   Seats: 57 ₹3474.00  Akasa Air  02:40-05:34
+G81853   Chennai    → Kolkata    12-03-2025   Seats: 22 ₹7639.00  Air India  12:36-03:52
+SG1854   Goa        → Pune       11-06-2025   Seats: 33 ₹5138.00  IndiGo     21:35-09:01
+UK1855   Bangalore  → Jaipur     15-07-2025   Seats: 60 ₹7547.00  GoFirst    01:32-04:53
+QP1856   Ahmedabad  → Mumbai     21-09-2025   Seats: 23 ₹4640.00  Air India  20:04-15:58
+AI1857   Chennai    → Mumbai     22-12-2025   Seats: 38 ₹6873.00  IndiGo     07:59-14:30
+QP1858   Ahmedabad  → Pune       24-02-2025   Seats: 50 ₹6047.00  IndiGo     17:51-08:34
+AI1859   Hyderabad  → Kolkata    04-05-2025   Seats: 49 ₹5100.00  Akasa Air  16:23-08:51
+UK1860   Delhi      → Hyderabad  04-06-2025   Seats: 43 ₹3811.00  Akasa Air  18:55-00:42
+G81861   Ahmedabad  → Delhi      16-07-2025   Seats: 65 ₹3840.00  SpiceJet   05:10-01:56
+QP1862   Jaipur     → Pune       22-11-2025   Seats: 77 ₹5817.00  Akasa Air  15:29-10:04
+QP1863   Goa        → Pune       27-11-2025   Seats: 26 ₹5451.00  Akasa Air  02:20-11:49
+G81864   Pune       → Bangalore  15-09-2025   Seats: 66 ₹6201.00  Air India  00:23-22:25
+6E1865   Bangalore  → Mumbai     05-09-2025   Seats: 66 ₹3103.00  SpiceJet   08:58-10:03
+QP1866   Goa        → Delhi      12-05-2025   Seats: 29 ₹5120.00  Air India  03:17-05:43
+6E1867   Jaipur     → Kolkata    12-04-2025   Seats: 71 ₹6837.00  Vistara    05:21-05:40
+QP1868   Chennai    → Pune       06-08-2025   Seats: 24 ₹3206.00  Air India  10:50-10:39
+AI1869   Mumbai     → Chennai    19-04-2025   Seats: 34 ₹5393.00  Air India  06:50-05:25
+SG1870   Jaipur     → Ahmedabad  26-03-2025   Seats: 44 ₹7963.00  IndiGo     14:49-06:01
+AI1871   Pune       → Kolkata    24-08-2025   Seats: 20 ₹3585.00  SpiceJet   20:48-05:21
+UK1872   Mumbai     → Hyderabad  11-11-2025   Seats: 49 ₹7862.00  GoFirst    21:58-05:14
+AI1873   Jaipur     → Goa        04-07-2025   Seats: 69 ₹3514.00  GoFirst    05:07-03:45
+QP1874   Mumbai     → Pune       23-08-2025   Seats: 41 ₹5295.00  IndiGo     04:42-12:51
+G81875   Ahmedabad  → Mumbai     25-09-2025   Seats: 72 ₹3760.00  IndiGo     02:01-13:45
+SG1876   Jaipur     → Mumbai     09-12-2025   Seats: 66 ₹3415.00  Air India  13:07-21:09
+G81877   Hyderabad  → Chennai    17-03-2025   Seats: 30 ₹6106.00  Akasa Air  19:22-22:06
+6E1878   Mumbai     → Jaipur     07-10-2025   Seats: 71 ₹6968.00  SpiceJet   10:35-03:38
+6E1879   Jaipur     → Pune       20-03-2025   Seats: 27 ₹3440.00  Air India  08:56-02:21
+AI1880   Chennai    → Goa        03-02-2025   Seats: 56 ₹7199.00  GoFirst    22:25-00:27
+6E1881   Mumbai     → Goa        26-03-2025   Seats: 60 ₹5986.00  Akasa Air  09:56-11:44
+6E1882   Ahmedabad  → Hyderabad  22-10-2025   Seats: 31 ₹5482.00  Akasa Air  16:01-14:49
+QP1883   Jaipur     → Bangalore  19-02-2025   Seats: 33 ₹5711.00  SpiceJet   23:29-13:00
+UK1884   Delhi      → Chennai    08-06-2025   Seats: 20 ₹6770.00  Air India  00:56-06:44
+AI1885   Delhi      → Ahmedabad  23-07-2025   Seats: 58 ₹5327.00  GoFirst    17:57-12:39
+AI1886   Mumbai     → Pune       14-07-2025   Seats: 78 ₹7896.00  Vistara    01:53-06:17
+G81887   Chennai    → Jaipur     15-01-2025   Seats: 33 ₹7590.00  Akasa Air  08:25-06:42
+6E1888   Pune       → Ahmedabad  19-08-2025   Seats: 47 ₹4066.00  IndiGo     13:43-23:20
+G81889   Chennai    → Hyderabad  23-01-2025   Seats: 33 ₹3683.00  Vistara    01:54-21:48
+UK1890   Bangalore  → Ahmedabad  19-06-2025   Seats: 52 ₹6953.00  Air India  08:26-01:08
+QP1891   Chennai    → Goa        24-03-2025   Seats: 68 ₹3378.00  GoFirst    01:11-12:53
+G81892   Pune       → Kolkata    17-07-2025   Seats: 35 ₹4853.00  IndiGo     07:25-12:54
+G81893   Mumbai     → Bangalore  12-08-2025   Seats: 20 ₹4077.00  Vistara    12:43-11:34
+SG1894   Chennai    → Hyderabad  26-09-2025   Seats: 52 ₹6366.00  Vistara    19:25-19:09
+AI1895   Chennai    → Goa        16-12-2025   Seats: 29 ₹4839.00  Akasa Air  21:50-03:04
+QP1896   Goa        → Hyderabad  08-05-2025   Seats: 64 ₹3263.00  SpiceJet   08:16-15:47
+G81897   Ahmedabad  → Bangalore  25-11-2025   Seats: 40 ₹4924.00  Akasa Air  15:53-03:46
+AI1898   Ahmedabad  → Kolkata    16-09-2025   Seats: 62 ₹4758.00  GoFirst    05:11-19:47
+QP1899   Hyderabad  → Delhi      04-05-2025   Seats: 68 ₹7714.00  Vistara    12:32-00:38
+QP1900   Bangalore  → Ahmedabad  04-12-2025   Seats: 47 ₹5297.00  Akasa Air  14:41-17:26
+AI1901   Ahmedabad  → Delhi      04-08-2025   Seats: 64 ₹6719.00  SpiceJet   05:01-20:19
+SG1902   Bangalore  → Goa        27-12-2025   Seats: 38 ₹3376.00  GoFirst    21:52-23:13
+G81903   Mumbai     → Jaipur     13-03-2025   Seats: 75 ₹7676.00  Vistara    03:51-15:19
+SG1904   Ahmedabad  → Bangalore  22-11-2025   Seats: 36 ₹5636.00  SpiceJet   16:18-13:15
+6E1905   Chennai    → Goa        21-02-2025   Seats: 31 ₹3054.00  Akasa Air  15:24-08:31
+AI1906   Ahmedabad  → Mumbai     05-09-2025   Seats: 55 ₹3068.00  Akasa Air  18:19-20:40
+QP1907   Pune       → Mumbai     21-09-2025   Seats: 32 ₹5808.00  Vistara    15:48-07:00
+QP1908   Chennai    → Delhi      28-05-2025   Seats: 50 ₹6231.00  Air India  05:54-16:03
+QP1909   Kolkata    → Ahmedabad  01-12-2025   Seats: 38 ₹4287.00  Air India  09:28-07:12
+UK1910   Jaipur     → Bangalore  24-02-2025   Seats: 62 ₹4140.00  IndiGo     10:58-12:25
+6E1911   Goa        → Hyderabad  10-08-2025   Seats: 65 ₹6516.00  Vistara    10:17-11:06
+6E1912   Delhi      → Hyderabad  26-12-2025   Seats: 27 ₹4466.00  Vistara    00:14-15:07
+QP1913   Bangalore  → Hyderabad  14-12-2025   Seats: 58 ₹7841.00  GoFirst    03:16-12:59
+6E1914   Hyderabad  → Mumbai     21-06-2025   Seats: 74 ₹7992.00  Akasa Air  16:43-00:24
+AI1915   Goa        → Ahmedabad  21-12-2025   Seats: 79 ₹5306.00  Air India  05:39-17:05
+SG1916   Ahmedabad  → Delhi      07-12-2025   Seats: 46 ₹5889.00  SpiceJet   15:10-07:18
+SG1917   Ahmedabad  → Mumbai     15-12-2025   Seats: 76 ₹7489.00  Vistara    16:53-08:08
+QP1918   Hyderabad  → Chennai    13-11-2025   Seats: 51 ₹6375.00  SpiceJet   17:39-08:06
+QP1919   Ahmedabad  → Delhi      22-03-2025   Seats: 22 ₹3906.00  Vistara    15:32-11:01
+SG1920   Hyderabad  → Delhi      15-07-2025   Seats: 72 ₹3066.00  Vistara    06:55-08:12
+SG1921   Kolkata    → Jaipur     06-07-2025   Seats: 25 ₹4687.00  Air India  10:14-12:20
+SG1922   Delhi      → Hyderabad  19-11-2025   Seats: 32 ₹5475.00  Akasa Air  01:05-15:13
+QP1923   Jaipur     → Chennai    16-12-2025   Seats: 61 ₹4150.00  Vistara    23:46-01:01
+AI1924   Mumbai     → Bangalore  03-05-2025   Seats: 23 ₹3295.00  Vistara    16:59-16:15
+UK1925   Pune       → Mumbai     22-08-2025   Seats: 58 ₹5877.00  Air India  16:19-03:39
+G81926   Chennai    → Hyderabad  16-11-2025   Seats: 50 ₹5045.00  Vistara    13:22-02:15
+QP1927   Jaipur     → Kolkata    09-06-2025   Seats: 34 ₹4929.00  GoFirst    05:53-23:18
+AI1928   Mumbai     → Pune       17-10-2025   Seats: 52 ₹7389.00  IndiGo     07:20-10:50
+SG1929   Pune       → Goa        22-06-2025   Seats: 79 ₹5975.00  SpiceJet   11:40-19:01
+QP1930   Kolkata    → Pune       26-04-2025   Seats: 27 ₹6128.00  SpiceJet   23:15-07:58
+SG1931   Ahmedabad  → Hyderabad  22-02-2025   Seats: 56 ₹7231.00  Air India  12:35-18:01
+G81932   Chennai    → Ahmedabad  25-05-2025   Seats: 55 ₹6342.00  GoFirst    21:53-20:11
+SG1933   Bangalore  → Hyderabad  05-07-2025   Seats: 49 ₹6837.00  GoFirst    08:44-04:04
+UK1934   Ahmedabad  → Pune       05-08-2025   Seats: 63 ₹3401.00  Air India  09:46-23:30
+SG1935   Jaipur     → Chennai    19-07-2025   Seats: 79 ₹5908.00  Vistara    17:31-12:22
+G81936   Kolkata    → Delhi      20-08-2025   Seats: 31 ₹3636.00  Akasa Air  14:44-21:36
+6E1937   Goa        → Mumbai     18-06-2025   Seats: 40 ₹6891.00  Vistara    17:05-18:31
+QP1938   Bangalore  → Ahmedabad  16-06-2025   Seats: 46 ₹7468.00  SpiceJet   13:08-19:54
+QP1939   Ahmedabad  → Delhi      19-09-2025   Seats: 43 ₹7796.00  IndiGo     16:36-21:21
+6E1940   Mumbai     → Pune       12-07-2025   Seats: 45 ₹6115.00  GoFirst    18:58-10:39
+G81941   Delhi      → Jaipur     21-04-2025   Seats: 51 ₹4421.00  SpiceJet   22:19-10:56
+AI1942   Jaipur     → Goa        20-12-2025   Seats: 30 ₹4276.00  SpiceJet   00:24-01:29
+UK1943   Mumbai     → Chennai    24-08-2025   Seats: 52 ₹4466.00  SpiceJet   14:50-16:11
+QP1944   Chennai    → Pune       10-03-2025   Seats: 21 ₹7125.00  GoFirst    09:39-12:28
+6E1945   Bangalore  → Pune       18-02-2025   Seats: 25 ₹5588.00  Air India  08:10-02:37
+G81946   Jaipur     → Ahmedabad  13-08-2025   Seats: 55 ₹7896.00  Akasa Air  19:38-10:13
+QP1947   Goa        → Jaipur     05-06-2025   Seats: 55 ₹7326.00  IndiGo     20:33-06:10
+UK1948   Kolkata    → Mumbai     02-05-2025   Seats: 34 ₹4465.00  SpiceJet   12:22-14:33
+UK1949   Ahmedabad  → Kolkata    17-05-2025   Seats: 30 ₹6989.00  IndiGo     01:31-09:51
+QP1950   Hyderabad  → Bangalore  07-10-2025   Seats: 77 ₹6734.00  Air India  01:18-17:12
+QP1951   Mumbai     → Bangalore  03-10-2025   Seats: 20 ₹7823.00  Vistara    21:51-20:44
+UK1952   Bangalore  → Delhi      21-02-2025   Seats: 66 ₹3416.00  Air India  19:55-03:02
+AI1953   Mumbai     → Pune       28-06-2025   Seats: 69 ₹5416.00  GoFirst    09:04-16:48
+G81954   Bangalore  → Delhi      24-04-2025   Seats: 77 ₹5000.00  GoFirst    18:28-09:17
+G81955   Mumbai     → Bangalore  25-12-2025   Seats: 54 ₹6199.00  SpiceJet   04:17-19:40
+6E1956   Chennai    → Kolkata    02-02-2025   Seats: 51 ₹7315.00  IndiGo     15:06-06:08
+AI1957   Kolkata    → Ahmedabad  05-03-2025   Seats: 20 ₹4523.00  Akasa Air  21:17-02:03
+6E1958   Hyderabad  → Kolkata    07-09-2025   Seats: 38 ₹7033.00  SpiceJet   06:12-01:24
+G81959   Hyderabad  → Ahmedabad  28-07-2025   Seats: 62 ₹6137.00  Air India  19:20-07:50
+G81960   Jaipur     → Ahmedabad  27-05-2025   Seats: 22 ₹5961.00  Akasa Air  13:04-02:10
+UK1961   Bangalore  → Goa        20-05-2025   Seats: 33 ₹7109.00  Air India  01:00-04:56
+AI1962   Chennai    → Delhi      21-07-2025   Seats: 53 ₹7921.00  Akasa Air  18:04-05:03
+G81963   Goa        → Ahmedabad  22-04-2025   Seats: 48 ₹5080.00  Vistara    20:56-09:15
+6E1964   Kolkata    → Delhi      05-12-2025   Seats: 65 ₹7664.00  IndiGo     01:13-18:24
+G81965   Ahmedabad  → Hyderabad  25-03-2025   Seats: 64 ₹4493.00  SpiceJet   19:47-08:02
+G81966   Bangalore  → Jaipur     27-12-2025   Seats: 53 ₹4585.00  Akasa Air  21:09-23:47
+UK1967   Mumbai     → Delhi      09-02-2025   Seats: 45 ₹7129.00  GoFirst    10:55-15:52
+UK1968   Pune       → Jaipur     23-03-2025   Seats: 66 ₹4230.00  Vistara    02:06-11:12
+SG1969   Ahmedabad  → Pune       23-09-2025   Seats: 71 ₹4017.00  IndiGo     18:18-21:34
+UK1970   Chennai    → Pune       18-02-2025   Seats: 62 ₹3082.00  SpiceJet   18:00-00:30
+SG1971   Bangalore  → Pune       12-01-2025   Seats: 45 ₹7333.00  GoFirst    20:49-05:54
+QP1972   Mumbai     → Hyderabad  03-09-2025   Seats: 44 ₹4707.00  Vistara    10:32-17:30
+G81973   Ahmedabad  → Delhi      13-02-2025   Seats: 21 ₹3378.00  Akasa Air  00:08-04:02
+6E1974   Bangalore  → Ahmedabad  18-06-2025   Seats: 62 ₹3129.00  IndiGo     16:54-05:11
+G81975   Ahmedabad  → Mumbai     09-01-2025   Seats: 39 ₹6731.00  IndiGo     03:26-18:45
+AI1976   Pune       → Mumbai     24-04-2025   Seats: 68 ₹5349.00  IndiGo     04:33-20:40
+6E1977   Bangalore  → Jaipur     21-11-2025   Seats: 26 ₹4871.00  Vistara    09:22-07:41
+6E1978   Hyderabad  → Ahmedabad  10-10-2025   Seats: 21 ₹3005.00  SpiceJet   06:20-00:03
+SG1979   Bangalore  → Kolkata    27-06-2025   Seats: 57 ₹6114.00  Vistara    07:03-12:16
+QP1980   Kolkata    → Delhi      03-01-2025   Seats: 30 ₹5025.00  Vistara    07:52-04:55
+QP1981   Bangalore  → Pune       11-04-2025   Seats: 46 ₹3393.00  IndiGo     11:55-14:02
+SG1982   Kolkata    → Hyderabad  10-03-2025   Seats: 55 ₹5901.00  Vistara    03:24-17:57
+SG1983   Ahmedabad  → Hyderabad  20-04-2025   Seats: 47 ₹6677.00  SpiceJet   02:30-16:45
+6E1984   Chennai    → Mumbai     10-01-2025   Seats: 67 ₹3012.00  GoFirst    03:44-05:54
+UK1985   Goa        → Hyderabad  25-12-2025   Seats: 32 ₹6203.00  Akasa Air  02:30-04:12
+SG1986   Delhi      → Goa        13-07-2025   Seats: 34 ₹4043.00  GoFirst    13:37-06:51
+AI1987   Ahmedabad  → Pune       08-03-2025   Seats: 21 ₹3129.00  IndiGo     23:05-23:00
+G81988   Jaipur     → Kolkata    08-09-2025   Seats: 21 ₹3314.00  Vistara    00:08-20:08
+QP1989   Bangalore  → Hyderabad  26-04-2025   Seats: 57 ₹5839.00  IndiGo     19:53-21:59
+SG1990   Kolkata    → Bangalore  27-11-2025   Seats: 65 ₹3866.00  GoFirst    04:32-02:02
+6E1991   Hyderabad  → Delhi      14-12-2025   Seats: 42 ₹7135.00  Air India  21:37-05:30
+6E1992   Mumbai     → Ahmedabad  04-06-2025   Seats: 51 ₹5207.00  Vistara    21:19-04:37
+6E1993   Mumbai     → Ahmedabad  08-07-2025   Seats: 33 ₹6078.00  SpiceJet   21:30-01:31
+SG1994   Chennai    → Pune       24-01-2025   Seats: 48 ₹3540.00  Akasa Air  16:05-01:51
+UK1995   Jaipur     → Pune       09-11-2025   Seats: 77 ₹7817.00  Akasa Air  04:31-05:41
+UK1996   Mumbai     → Jaipur     11-10-2025   Seats: 60 ₹3162.00  Akasa Air  18:50-09:03
+AI1997   Mumbai     → Hyderabad  20-06-2025   Seats: 20 ₹6681.00  Vistara    07:21-22:40
+UK1998   Ahmedabad  → Bangalore  11-08-2025   Seats: 41 ₹5061.00  Air India  03:14-00:25
+QP1999   Mumbai     → Goa        16-04-2025   Seats: 67 ₹5021.00  GoFirst    21:48-06:39
+G82000   Goa        → Chennai    26-11-2025   Seats: 57 ₹7501.00  Akasa Air  02:09-00:33
+
+=== Passengers ===
+User1 | user1@gmail.com | P1001
+User2 | user2@gmail.com | P1002
+User3 | user3@gmail.com | P1003
+User4 | user4@gmail.com | P1004
+User5 | user5@gmail.com | P1005
+User6 | user6@gmail.com | P1006
+User7 | user7@gmail.com | P1007
+User8 | user8@gmail.com | P1008
+User9 | user9@gmail.com | P1009
+User10 | user10@gmail.com | P1010
+User11 | user11@gmail.com | P1011
+User12 | user12@gmail.com | P1012
+User13 | user13@gmail.com | P1013
+User14 | user14@gmail.com | P1014
+User15 | user15@gmail.com | P1015
+User16 | user16@gmail.com | P1016
+User17 | user17@gmail.com | P1017
+User18 | user18@gmail.com | P1018
+User19 | user19@gmail.com | P1019
+User20 | user20@gmail.com | P1020
+kushagra | kush@gmail.com | 1234
+
+=== Reservations ===
+RES1 | User3 | UK1948 | Kolkata->Mumbai | 02-05-2025
+RES2 | User3 | QP1522 | Kolkata->Hyderabad | 24-03-2025
+RES3 | User18 | 6E1371 | Kolkata->Jaipur | 06-03-2025
+RES4 | User19 | SG1080 | Goa->Mumbai | 15-03-2025
+RES5 | User6 | AI1173 | Ahmedabad->Hyderabad | 24-08-2025
+RES6 | User14 | G81087 | Hyderabad->Ahmedabad | 04-11-2025
+RES7 | User20 | SG1367 | Jaipur->Kolkata | 02-01-2025
+RES8 | User18 | SG1677 | Kolkata->Goa | 03-11-2025
+RES9 | User10 | UK1001 | Goa->Kolkata | 17-03-2025
+RES10 | User17 | SG1230 | Chennai->Bangalore | 06-03-2025
+RES11 | User15 | 6E1615 | Jaipur->Ahmedabad | 01-10-2025
+RES12 | User9 | UK1610 | Jaipur->Kolkata | 22-09-2025
+RES13 | User6 | 6E1812 | Goa->Hyderabad | 27-12-2025
+RES14 | User19 | UK1345 | Bangalore->Goa | 15-08-2025
+RES15 | User11 | QP1301 | Ahmedabad->Bangalore | 02-01-2025
+RES16 | User13 | AI1029 | Chennai->Hyderabad | 08-10-2025
+RES17 | User16 | 6E1151 | Pune->Hyderabad | 09-06-2025
+RES18 | User2 | AI1524 | Bangalore->Mumbai | 03-05-2025
+RES19 | User2 | QP1710 | Hyderabad->Chennai | 18-05-2025
+RES20 | User16 | 6E1905 | Chennai->Goa | 21-02-2025
+RES21 | User2 | QP1563 | Pune->Bangalore | 26-01-2025
+RES22 | User10 | SG1174 | Ahmedabad->Jaipur | 06-06-2025
+RES23 | User3 | G81568 | Delhi->Mumbai | 24-06-2025
+RES24 | User12 | 6E1376 | Kolkata->Chennai | 24-01-2025
+RES25 | User10 | G81476 | Kolkata->Hyderabad | 18-08-2025
+RES26 | User7 | SG1383 | Ahmedabad->Delhi | 19-06-2025
+RES27 | User4 | UK1934 | Ahmedabad->Pune | 05-08-2025
+RES28 | User18 | UK1545 | Hyderabad->Bangalore | 24-07-2025
+RES29 | User2 | 6E1127 | Jaipur->Delhi | 23-09-2025
+RES30 | User14 | G81434 | Delhi->Goa | 22-08-2025
+RES31 | User3 | SG1929 | Pune->Goa | 22-06-2025
+RES32 | User19 | G81641 | Delhi->Kolkata | 13-10-2025
+RES33 | User11 | 6E1958 | Hyderabad->Kolkata | 07-09-2025
+RES34 | User20 | SG1314 | Goa->Ahmedabad | 26-04-2025
+RES35 | User17 | SG1870 | Jaipur->Ahmedabad | 26-03-2025
+RES36 | User18 | 6E1659 | Goa->Pune | 23-09-2025
+RES37 | User6 | SG1904 | Ahmedabad->Bangalore | 22-11-2025
+RES38 | User14 | AI1494 | Pune->Kolkata | 27-07-2025
+RES39 | User13 | G81092 | Delhi->Bangalore | 04-09-2025
+RES40 | User3 | 6E1354 | Jaipur->Delhi | 14-10-2025
+RES41 | User10 | QP1291 | Goa->Mumbai | 03-04-2025
+RES42 | User19 | G81246 | Hyderabad->Chennai | 20-04-2025
+RES43 | User7 | QP1612 | Pune->Chennai | 10-05-2025
+RES44 | User9 | UK1211 | Chennai->Goa | 19-08-2025
+RES45 | User7 | SG1548 | Kolkata->Mumbai | 08-08-2025
+RES46 | User9 | G81797 | Ahmedabad->Delhi | 27-07-2025
+RES47 | User9 | 6E1257 | Kolkata->Chennai | 01-10-2025
+RES48 | User9 | QP1814 | Jaipur->Kolkata | 22-09-2025
+RES49 | User10 | 6E1115 | Pune->Goa | 15-09-2025
+RES50 | User3 | 6E1071 | Goa->Mumbai | 10-02-2025
+RES51 | User3 | 6E1552 | Mumbai->Bangalore | 10-11-2025
+RES52 | User20 | G81988 | Jaipur->Kolkata | 08-09-2025
+RES53 | User18 | G81650 | Delhi->Goa | 11-02-2025
+RES54 | User19 | SG1082 | Hyderabad->Chennai | 10-11-2025
+RES55 | User8 | QP1502 | Hyderabad->Pune | 04-04-2025
+RES56 | User4 | G81975 | Ahmedabad->Mumbai | 09-01-2025
+RES57 | User3 | UK1996 | Mumbai->Jaipur | 11-10-2025
+RES58 | User5 | UK1030 | Pune->Kolkata | 08-08-2025
+RES59 | User10 | QP1710 | Hyderabad->Chennai | 18-05-2025
+RES60 | User19 | G81598 | Jaipur->Chennai | 27-02-2025
+RES61 | User6 | QP1736 | Pune->Delhi | 15-09-2025
+RES62 | User2 | QP1247 | Kolkata->Jaipur | 08-11-2025
+RES63 | User10 | G81586 | Kolkata->Mumbai | 04-08-2025
+RES64 | User18 | 6E1128 | Goa->Kolkata | 17-04-2025
+RES65 | User19 | QP1772 | Pune->Ahmedabad | 13-11-2025
+RES66 | User10 | AI1815 | Hyderabad->Mumbai | 04-07-2025
+RES67 | User17 | AI1263 | Jaipur->Mumbai | 22-10-2025
+RES68 | User3 | G81422 | Jaipur->Hyderabad | 23-09-2025
+RES69 | User5 | SG1644 | Hyderabad->Chennai | 19-07-2025
+RES70 | User10 | SG1614 | Kolkata->Chennai | 20-11-2025
+RES71 | User11 | SG1603 | Chennai->Goa | 07-01-2025
+RES72 | User7 | AI1859 | Hyderabad->Kolkata | 04-05-2025
+RES73 | User9 | QP1858 | Ahmedabad->Pune | 24-02-2025
+RES74 | User9 | SG1644 | Hyderabad->Chennai | 19-07-2025
+RES75 | User19 | UK1872 | Mumbai->Hyderabad | 11-11-2025
+RES76 | User20 | 6E1189 | Mumbai->Goa | 13-11-2025
+RES77 | User15 | G81285 | Chennai->Ahmedabad | 09-02-2025
+RES78 | User10 | G81283 | Kolkata->Bangalore | 25-05-2025
+RES79 | User9 | SG1504 | Ahmedabad->Pune | 10-02-2025
+RES80 | User3 | QP1939 | Ahmedabad->Delhi | 19-09-2025
+RES81 | User19 | QP1716 | Hyderabad->Kolkata | 27-08-2025
+RES82 | User8 | AI1871 | Pune->Kolkata | 24-08-2025
+RES83 | User10 | AI1592 | Goa->Ahmedabad | 24-01-2025
+RES84 | User10 | AI1278 | Chennai->Bangalore | 22-05-2025
+RES85 | User20 | SG1738 | Chennai->Goa | 15-12-2025
+RES86 | User5 | AI1687 | Hyderabad->Jaipur | 05-08-2025
+RES87 | User11 | AI1487 | Jaipur->Hyderabad | 10-11-2025
+RES88 | User7 | 6E1338 | Ahmedabad->Pune | 15-09-2025
+RES89 | User8 | AI1105 | Ahmedabad->Bangalore | 10-04-2025
+RES90 | User20 | 6E1059 | Jaipur->Ahmedabad | 25-11-2025
+RES91 | User9 | 6E1558 | Goa->Jaipur | 11-11-2025
+RES92 | User11 | UK1579 | Delhi->Jaipur | 20-08-2025
+RES93 | User13 | UK1217 | Jaipur->Pune | 27-09-2025
+RES94 | User6 | G81973 | Ahmedabad->Delhi | 13-02-2025
+RES95 | User14 | 6E1655 | Delhi->Jaipur | 18-03-2025
+RES96 | User11 | SG1194 | Mumbai->Ahmedabad | 07-06-2025
+RES97 | User1 | G81119 | Mumbai->Pune | 14-04-2025
+RES98 | User15 | QP1938 | Bangalore->Ahmedabad | 16-06-2025
+RES99 | User6 | UK1679 | Delhi->Goa | 08-11-2025
+RES100 | User10 | G81936 | Kolkata->Delhi | 20-08-2025
+RES101 | kushagra | QP1249 | Goa->Chennai | 03-02-2025
